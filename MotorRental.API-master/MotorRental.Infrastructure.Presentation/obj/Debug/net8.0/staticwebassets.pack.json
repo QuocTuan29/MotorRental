@@ -1,0 +1,1109 @@
+{
+  "Files": [
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\3rdpartylicenses.txt",
+      "PackagePath": "staticwebassets\\3rdpartylicenses.txt"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\ProductImages\\170fd6c2-12e9-415d-028a-08dc876c728f.jpg",
+      "PackagePath": "staticwebassets\\ProductImages\\170fd6c2-12e9-415d-028a-08dc876c728f.jpg"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\ProductImages\\1af6f0fe-722e-439f-754c-08dc94e654eb.jpeg",
+      "PackagePath": "staticwebassets\\ProductImages\\1af6f0fe-722e-439f-754c-08dc94e654eb.jpeg"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\ProductImages\\4e3bfb08-3b30-4d10-ef1c-08dc8884e61c.jfif",
+      "PackagePath": "staticwebassets\\ProductImages\\4e3bfb08-3b30-4d10-ef1c-08dc8884e61c.jfif"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\ProductImages\\814a0254-fc27-45ee-0490-08dc94c519f7.jpeg",
+      "PackagePath": "staticwebassets\\ProductImages\\814a0254-fc27-45ee-0490-08dc94c519f7.jpeg"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\ProductImages\\8742bcbc-33ce-4643-0492-08dc94c519f7.jpeg",
+      "PackagePath": "staticwebassets\\ProductImages\\8742bcbc-33ce-4643-0492-08dc94c519f7.jpeg"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\ProductImages\\a6a5e4f6-ec1e-426e-fddc-08dc89167ce0.jpg",
+      "PackagePath": "staticwebassets\\ProductImages\\a6a5e4f6-ec1e-426e-fddc-08dc89167ce0.jpg"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\ProductImages\\babba33e-4e69-4dd1-6ed8-08dc89518fd2.jpg",
+      "PackagePath": "staticwebassets\\ProductImages\\babba33e-4e69-4dd1-6ed8-08dc89518fd2.jpg"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\ProductImages\\badb5bf5-3053-4eb1-f962-08dc88fccde3.jpg",
+      "PackagePath": "staticwebassets\\ProductImages\\badb5bf5-3053-4eb1-f962-08dc88fccde3.jpg"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\ProductImages\\c99d57bf-72f3-466a-048e-08dc94c519f7.jpeg",
+      "PackagePath": "staticwebassets\\ProductImages\\c99d57bf-72f3-466a-048e-08dc94c519f7.jpeg"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\ProductImages\\d9e56138-ef05-4703-0491-08dc94c519f7.jpeg",
+      "PackagePath": "staticwebassets\\ProductImages\\d9e56138-ef05-4703-0491-08dc94c519f7.jpeg"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\ProductImages\\dbcb8158-a691-4efb-975f-08dc8a1ebfad.jfif",
+      "PackagePath": "staticwebassets\\ProductImages\\dbcb8158-a691-4efb-975f-08dc8a1ebfad.jfif"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\ProductImages\\fbe94558-8424-4d71-87f0-08dc94e419fb.jpeg",
+      "PackagePath": "staticwebassets\\ProductImages\\fbe94558-8424-4d71-87f0-08dc94e419fb.jpeg"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\ProductImages\\fc9e2f95-acbc-4310-1e4d-08dc8b5de1ff.jfif",
+      "PackagePath": "staticwebassets\\ProductImages\\fc9e2f95-acbc-4310-1e4d-08dc8b5de1ff.jfif"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\css\\app-creative-dark.css",
+      "PackagePath": "staticwebassets\\assets\\lib\\css\\app-creative-dark.css"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\css\\app-creative-dark.min.css",
+      "PackagePath": "staticwebassets\\assets\\lib\\css\\app-creative-dark.min.css"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\css\\app-creative-dark.min.css.map",
+      "PackagePath": "staticwebassets\\assets\\lib\\css\\app-creative-dark.min.css.map"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\css\\app-creative.css",
+      "PackagePath": "staticwebassets\\assets\\lib\\css\\app-creative.css"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\css\\app-creative.min.css",
+      "PackagePath": "staticwebassets\\assets\\lib\\css\\app-creative.min.css"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\css\\app-creative.min.css.map",
+      "PackagePath": "staticwebassets\\assets\\lib\\css\\app-creative.min.css.map"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\css\\app-dark.css",
+      "PackagePath": "staticwebassets\\assets\\lib\\css\\app-dark.css"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\css\\app-dark.min.css",
+      "PackagePath": "staticwebassets\\assets\\lib\\css\\app-dark.min.css"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\css\\app-dark.min.css.map",
+      "PackagePath": "staticwebassets\\assets\\lib\\css\\app-dark.min.css.map"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\css\\app-modern-dark.css",
+      "PackagePath": "staticwebassets\\assets\\lib\\css\\app-modern-dark.css"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\css\\app-modern-dark.min.css",
+      "PackagePath": "staticwebassets\\assets\\lib\\css\\app-modern-dark.min.css"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\css\\app-modern-dark.min.css.map",
+      "PackagePath": "staticwebassets\\assets\\lib\\css\\app-modern-dark.min.css.map"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\css\\app-modern.css",
+      "PackagePath": "staticwebassets\\assets\\lib\\css\\app-modern.css"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\css\\app-modern.min.css",
+      "PackagePath": "staticwebassets\\assets\\lib\\css\\app-modern.min.css"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\css\\app-modern.min.css.map",
+      "PackagePath": "staticwebassets\\assets\\lib\\css\\app-modern.min.css.map"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\css\\app.css",
+      "PackagePath": "staticwebassets\\assets\\lib\\css\\app.css"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\css\\app.min.css",
+      "PackagePath": "staticwebassets\\assets\\lib\\css\\app.min.css"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\css\\app.min.css.map",
+      "PackagePath": "staticwebassets\\assets\\lib\\css\\app.min.css.map"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\css\\icons.css",
+      "PackagePath": "staticwebassets\\assets\\lib\\css\\icons.css"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\css\\icons.min.css",
+      "PackagePath": "staticwebassets\\assets\\lib\\css\\icons.min.css"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\css\\icons.min.css.map",
+      "PackagePath": "staticwebassets\\assets\\lib\\css\\icons.min.css.map"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\css\\vendor\\britecharts.min.css",
+      "PackagePath": "staticwebassets\\assets\\lib\\css\\vendor\\britecharts.min.css"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\css\\vendor\\buttons.bootstrap4.css",
+      "PackagePath": "staticwebassets\\assets\\lib\\css\\vendor\\buttons.bootstrap4.css"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\css\\vendor\\dataTables.bootstrap4.css",
+      "PackagePath": "staticwebassets\\assets\\lib\\css\\vendor\\dataTables.bootstrap4.css"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\css\\vendor\\frappe-gantt.css",
+      "PackagePath": "staticwebassets\\assets\\lib\\css\\vendor\\frappe-gantt.css"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\css\\vendor\\fullcalendar.min.css",
+      "PackagePath": "staticwebassets\\assets\\lib\\css\\vendor\\fullcalendar.min.css"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\css\\vendor\\jquery-jvectormap-1.2.2.css",
+      "PackagePath": "staticwebassets\\assets\\lib\\css\\vendor\\jquery-jvectormap-1.2.2.css"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\css\\vendor\\responsive.bootstrap4.css",
+      "PackagePath": "staticwebassets\\assets\\lib\\css\\vendor\\responsive.bootstrap4.css"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\css\\vendor\\select.bootstrap4.css",
+      "PackagePath": "staticwebassets\\assets\\lib\\css\\vendor\\select.bootstrap4.css"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\css\\vendor\\simplemde.min.css",
+      "PackagePath": "staticwebassets\\assets\\lib\\css\\vendor\\simplemde.min.css"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\css\\vendor\\summernote-bs4.css",
+      "PackagePath": "staticwebassets\\assets\\lib\\css\\vendor\\summernote-bs4.css"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\fonts\\FontAwesome.otf",
+      "PackagePath": "staticwebassets\\assets\\lib\\fonts\\FontAwesome.otf"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\fonts\\Nunito-Bold.eot",
+      "PackagePath": "staticwebassets\\assets\\lib\\fonts\\Nunito-Bold.eot"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\fonts\\Nunito-Bold.svg",
+      "PackagePath": "staticwebassets\\assets\\lib\\fonts\\Nunito-Bold.svg"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\fonts\\Nunito-Bold.ttf",
+      "PackagePath": "staticwebassets\\assets\\lib\\fonts\\Nunito-Bold.ttf"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\fonts\\Nunito-Bold.woff",
+      "PackagePath": "staticwebassets\\assets\\lib\\fonts\\Nunito-Bold.woff"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\fonts\\Nunito-Light.svg",
+      "PackagePath": "staticwebassets\\assets\\lib\\fonts\\Nunito-Light.svg"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\fonts\\Nunito-Light.ttf",
+      "PackagePath": "staticwebassets\\assets\\lib\\fonts\\Nunito-Light.ttf"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\fonts\\Nunito-Light.woff",
+      "PackagePath": "staticwebassets\\assets\\lib\\fonts\\Nunito-Light.woff"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\fonts\\Nunito-Light.woff2",
+      "PackagePath": "staticwebassets\\assets\\lib\\fonts\\Nunito-Light.woff2"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\fonts\\Nunito-Regular.eot",
+      "PackagePath": "staticwebassets\\assets\\lib\\fonts\\Nunito-Regular.eot"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\fonts\\Nunito-Regular.svg",
+      "PackagePath": "staticwebassets\\assets\\lib\\fonts\\Nunito-Regular.svg"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\fonts\\Nunito-Regular.ttf",
+      "PackagePath": "staticwebassets\\assets\\lib\\fonts\\Nunito-Regular.ttf"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\fonts\\Nunito-Regular.woff",
+      "PackagePath": "staticwebassets\\assets\\lib\\fonts\\Nunito-Regular.woff"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\fonts\\Nunito-SemiBold.eot",
+      "PackagePath": "staticwebassets\\assets\\lib\\fonts\\Nunito-SemiBold.eot"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\fonts\\Nunito-SemiBold.svg",
+      "PackagePath": "staticwebassets\\assets\\lib\\fonts\\Nunito-SemiBold.svg"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\fonts\\Nunito-SemiBold.ttf",
+      "PackagePath": "staticwebassets\\assets\\lib\\fonts\\Nunito-SemiBold.ttf"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\fonts\\Nunito-SemiBold.woff",
+      "PackagePath": "staticwebassets\\assets\\lib\\fonts\\Nunito-SemiBold.woff"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\fonts\\dripicons-v2.eot",
+      "PackagePath": "staticwebassets\\assets\\lib\\fonts\\dripicons-v2.eot"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\fonts\\dripicons-v2.svg",
+      "PackagePath": "staticwebassets\\assets\\lib\\fonts\\dripicons-v2.svg"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\fonts\\dripicons-v2.ttf",
+      "PackagePath": "staticwebassets\\assets\\lib\\fonts\\dripicons-v2.ttf"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\fonts\\dripicons-v2.woff",
+      "PackagePath": "staticwebassets\\assets\\lib\\fonts\\dripicons-v2.woff"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\fonts\\fontawesome-webfont.eot",
+      "PackagePath": "staticwebassets\\assets\\lib\\fonts\\fontawesome-webfont.eot"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\fonts\\fontawesome-webfont.svg",
+      "PackagePath": "staticwebassets\\assets\\lib\\fonts\\fontawesome-webfont.svg"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\fonts\\fontawesome-webfont.ttf",
+      "PackagePath": "staticwebassets\\assets\\lib\\fonts\\fontawesome-webfont.ttf"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\fonts\\fontawesome-webfont.woff",
+      "PackagePath": "staticwebassets\\assets\\lib\\fonts\\fontawesome-webfont.woff"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\fonts\\fontawesome-webfont.woff2",
+      "PackagePath": "staticwebassets\\assets\\lib\\fonts\\fontawesome-webfont.woff2"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\fonts\\materialdesignicons-webfont.eot",
+      "PackagePath": "staticwebassets\\assets\\lib\\fonts\\materialdesignicons-webfont.eot"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\fonts\\materialdesignicons-webfont.ttf",
+      "PackagePath": "staticwebassets\\assets\\lib\\fonts\\materialdesignicons-webfont.ttf"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\fonts\\materialdesignicons-webfont.woff",
+      "PackagePath": "staticwebassets\\assets\\lib\\fonts\\materialdesignicons-webfont.woff"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\fonts\\materialdesignicons-webfont.woff2",
+      "PackagePath": "staticwebassets\\assets\\lib\\fonts\\materialdesignicons-webfont.woff2"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\fonts\\summernote.eot",
+      "PackagePath": "staticwebassets\\assets\\lib\\fonts\\summernote.eot"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\fonts\\summernote.ttf",
+      "PackagePath": "staticwebassets\\assets\\lib\\fonts\\summernote.ttf"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\fonts\\summernote.woff",
+      "PackagePath": "staticwebassets\\assets\\lib\\fonts\\summernote.woff"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\fonts\\summernote.woff2",
+      "PackagePath": "staticwebassets\\assets\\lib\\fonts\\summernote.woff2"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\fonts\\unicons.eot",
+      "PackagePath": "staticwebassets\\assets\\lib\\fonts\\unicons.eot"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\fonts\\unicons.svg",
+      "PackagePath": "staticwebassets\\assets\\lib\\fonts\\unicons.svg"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\fonts\\unicons.ttf",
+      "PackagePath": "staticwebassets\\assets\\lib\\fonts\\unicons.ttf"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\fonts\\unicons.woff",
+      "PackagePath": "staticwebassets\\assets\\lib\\fonts\\unicons.woff"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\fonts\\unicons.woff2",
+      "PackagePath": "staticwebassets\\assets\\lib\\fonts\\unicons.woff2"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\images\\attached-files\\img-1.jpg",
+      "PackagePath": "staticwebassets\\assets\\lib\\images\\attached-files\\img-1.jpg"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\images\\attached-files\\img-2.jpg",
+      "PackagePath": "staticwebassets\\assets\\lib\\images\\attached-files\\img-2.jpg"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\images\\attached-files\\img-3.jpg",
+      "PackagePath": "staticwebassets\\assets\\lib\\images\\attached-files\\img-3.jpg"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\images\\barcode.png",
+      "PackagePath": "staticwebassets\\assets\\lib\\images\\barcode.png"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\images\\bg-auth.jpg",
+      "PackagePath": "staticwebassets\\assets\\lib\\images\\bg-auth.jpg"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\images\\bg-pattern-dark.png",
+      "PackagePath": "staticwebassets\\assets\\lib\\images\\bg-pattern-dark.png"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\images\\bg-pattern-light.svg",
+      "PackagePath": "staticwebassets\\assets\\lib\\images\\bg-pattern-light.svg"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\images\\bg-pattern.png",
+      "PackagePath": "staticwebassets\\assets\\lib\\images\\bg-pattern.png"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\images\\brands\\bitbucket.png",
+      "PackagePath": "staticwebassets\\assets\\lib\\images\\brands\\bitbucket.png"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\images\\brands\\dribbble.png",
+      "PackagePath": "staticwebassets\\assets\\lib\\images\\brands\\dribbble.png"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\images\\brands\\dropbox.png",
+      "PackagePath": "staticwebassets\\assets\\lib\\images\\brands\\dropbox.png"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\images\\brands\\g-suite.png",
+      "PackagePath": "staticwebassets\\assets\\lib\\images\\brands\\g-suite.png"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\images\\brands\\github.png",
+      "PackagePath": "staticwebassets\\assets\\lib\\images\\brands\\github.png"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\images\\brands\\slack.png",
+      "PackagePath": "staticwebassets\\assets\\lib\\images\\brands\\slack.png"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\images\\email-campaign.svg",
+      "PackagePath": "staticwebassets\\assets\\lib\\images\\email-campaign.svg"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\images\\favicon.ico",
+      "PackagePath": "staticwebassets\\assets\\lib\\images\\favicon.ico"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\images\\features-1.svg",
+      "PackagePath": "staticwebassets\\assets\\lib\\images\\features-1.svg"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\images\\features-2.svg",
+      "PackagePath": "staticwebassets\\assets\\lib\\images\\features-2.svg"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\images\\file-searching.svg",
+      "PackagePath": "staticwebassets\\assets\\lib\\images\\file-searching.svg"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\images\\flags\\french.jpg",
+      "PackagePath": "staticwebassets\\assets\\lib\\images\\flags\\french.jpg"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\images\\flags\\germany.jpg",
+      "PackagePath": "staticwebassets\\assets\\lib\\images\\flags\\germany.jpg"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\images\\flags\\italy.jpg",
+      "PackagePath": "staticwebassets\\assets\\lib\\images\\flags\\italy.jpg"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\images\\flags\\russia.jpg",
+      "PackagePath": "staticwebassets\\assets\\lib\\images\\flags\\russia.jpg"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\images\\flags\\spain.jpg",
+      "PackagePath": "staticwebassets\\assets\\lib\\images\\flags\\spain.jpg"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\images\\flags\\us.jpg",
+      "PackagePath": "staticwebassets\\assets\\lib\\images\\flags\\us.jpg"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\images\\help-icon.svg",
+      "PackagePath": "staticwebassets\\assets\\lib\\images\\help-icon.svg"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\images\\ico-instagram.png",
+      "PackagePath": "staticwebassets\\assets\\lib\\images\\ico-instagram.png"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\images\\ico-messenger.png",
+      "PackagePath": "staticwebassets\\assets\\lib\\images\\ico-messenger.png"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\images\\layouts\\layout-1.png",
+      "PackagePath": "staticwebassets\\assets\\lib\\images\\layouts\\layout-1.png"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\images\\layouts\\layout-2.png",
+      "PackagePath": "staticwebassets\\assets\\lib\\images\\layouts\\layout-2.png"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\images\\layouts\\layout-3.png",
+      "PackagePath": "staticwebassets\\assets\\lib\\images\\layouts\\layout-3.png"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\images\\layouts\\layout-4.png",
+      "PackagePath": "staticwebassets\\assets\\lib\\images\\layouts\\layout-4.png"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\images\\layouts\\layout-5.png",
+      "PackagePath": "staticwebassets\\assets\\lib\\images\\layouts\\layout-5.png"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\images\\layouts\\layout-6.png",
+      "PackagePath": "staticwebassets\\assets\\lib\\images\\layouts\\layout-6.png"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\images\\logo-dark.png",
+      "PackagePath": "staticwebassets\\assets\\lib\\images\\logo-dark.png"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\images\\logo-light.png",
+      "PackagePath": "staticwebassets\\assets\\lib\\images\\logo-light.png"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\images\\logo.png",
+      "PackagePath": "staticwebassets\\assets\\lib\\images\\logo.png"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\images\\logo_sm.png",
+      "PackagePath": "staticwebassets\\assets\\lib\\images\\logo_sm.png"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\images\\logo_sm_dark.png",
+      "PackagePath": "staticwebassets\\assets\\lib\\images\\logo_sm_dark.png"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\images\\mail_sent.svg",
+      "PackagePath": "staticwebassets\\assets\\lib\\images\\mail_sent.svg"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\images\\maintenance.svg",
+      "PackagePath": "staticwebassets\\assets\\lib\\images\\maintenance.svg"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\images\\payments\\amazon.png",
+      "PackagePath": "staticwebassets\\assets\\lib\\images\\payments\\amazon.png"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\images\\payments\\american-express.png",
+      "PackagePath": "staticwebassets\\assets\\lib\\images\\payments\\american-express.png"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\images\\payments\\btc.png",
+      "PackagePath": "staticwebassets\\assets\\lib\\images\\payments\\btc.png"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\images\\payments\\citi.png",
+      "PackagePath": "staticwebassets\\assets\\lib\\images\\payments\\citi.png"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\images\\payments\\cod.png",
+      "PackagePath": "staticwebassets\\assets\\lib\\images\\payments\\cod.png"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\images\\payments\\discover.png",
+      "PackagePath": "staticwebassets\\assets\\lib\\images\\payments\\discover.png"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\images\\payments\\master.png",
+      "PackagePath": "staticwebassets\\assets\\lib\\images\\payments\\master.png"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\images\\payments\\payoneer.png",
+      "PackagePath": "staticwebassets\\assets\\lib\\images\\payments\\payoneer.png"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\images\\payments\\paypal.png",
+      "PackagePath": "staticwebassets\\assets\\lib\\images\\payments\\paypal.png"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\images\\payments\\stripe.png",
+      "PackagePath": "staticwebassets\\assets\\lib\\images\\payments\\stripe.png"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\images\\payments\\visa.png",
+      "PackagePath": "staticwebassets\\assets\\lib\\images\\payments\\visa.png"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\images\\products\\product-1.jpg",
+      "PackagePath": "staticwebassets\\assets\\lib\\images\\products\\product-1.jpg"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\images\\products\\product-2.jpg",
+      "PackagePath": "staticwebassets\\assets\\lib\\images\\products\\product-2.jpg"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\images\\products\\product-3.jpg",
+      "PackagePath": "staticwebassets\\assets\\lib\\images\\products\\product-3.jpg"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\images\\products\\product-4.jpg",
+      "PackagePath": "staticwebassets\\assets\\lib\\images\\products\\product-4.jpg"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\images\\products\\product-5.jpg",
+      "PackagePath": "staticwebassets\\assets\\lib\\images\\products\\product-5.jpg"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\images\\products\\product-6.jpg",
+      "PackagePath": "staticwebassets\\assets\\lib\\images\\products\\product-6.jpg"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\images\\projects\\project-1.jpg",
+      "PackagePath": "staticwebassets\\assets\\lib\\images\\projects\\project-1.jpg"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\images\\projects\\project-2.jpg",
+      "PackagePath": "staticwebassets\\assets\\lib\\images\\projects\\project-2.jpg"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\images\\projects\\project-3.jpg",
+      "PackagePath": "staticwebassets\\assets\\lib\\images\\projects\\project-3.jpg"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\images\\projects\\project-4.jpg",
+      "PackagePath": "staticwebassets\\assets\\lib\\images\\projects\\project-4.jpg"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\images\\report.svg",
+      "PackagePath": "staticwebassets\\assets\\lib\\images\\report.svg"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\images\\small\\small-1.jpg",
+      "PackagePath": "staticwebassets\\assets\\lib\\images\\small\\small-1.jpg"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\images\\small\\small-2.jpg",
+      "PackagePath": "staticwebassets\\assets\\lib\\images\\small\\small-2.jpg"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\images\\small\\small-3.jpg",
+      "PackagePath": "staticwebassets\\assets\\lib\\images\\small\\small-3.jpg"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\images\\small\\small-4.jpg",
+      "PackagePath": "staticwebassets\\assets\\lib\\images\\small\\small-4.jpg"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\images\\startman.svg",
+      "PackagePath": "staticwebassets\\assets\\lib\\images\\startman.svg"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\images\\startup.svg",
+      "PackagePath": "staticwebassets\\assets\\lib\\images\\startup.svg"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\images\\users\\avatar-1.jpg",
+      "PackagePath": "staticwebassets\\assets\\lib\\images\\users\\avatar-1.jpg"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\images\\users\\avatar-10.jpg",
+      "PackagePath": "staticwebassets\\assets\\lib\\images\\users\\avatar-10.jpg"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\images\\users\\avatar-2.jpg",
+      "PackagePath": "staticwebassets\\assets\\lib\\images\\users\\avatar-2.jpg"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\images\\users\\avatar-3.jpg",
+      "PackagePath": "staticwebassets\\assets\\lib\\images\\users\\avatar-3.jpg"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\images\\users\\avatar-4.jpg",
+      "PackagePath": "staticwebassets\\assets\\lib\\images\\users\\avatar-4.jpg"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\images\\users\\avatar-5.jpg",
+      "PackagePath": "staticwebassets\\assets\\lib\\images\\users\\avatar-5.jpg"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\images\\users\\avatar-6.jpg",
+      "PackagePath": "staticwebassets\\assets\\lib\\images\\users\\avatar-6.jpg"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\images\\users\\avatar-7.jpg",
+      "PackagePath": "staticwebassets\\assets\\lib\\images\\users\\avatar-7.jpg"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\images\\users\\avatar-8.jpg",
+      "PackagePath": "staticwebassets\\assets\\lib\\images\\users\\avatar-8.jpg"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\images\\users\\avatar-9.jpg",
+      "PackagePath": "staticwebassets\\assets\\lib\\images\\users\\avatar-9.jpg"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\images\\waves.png",
+      "PackagePath": "staticwebassets\\assets\\lib\\images\\waves.png"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\js\\app.js",
+      "PackagePath": "staticwebassets\\assets\\lib\\js\\app.js"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\js\\app.min.js",
+      "PackagePath": "staticwebassets\\assets\\lib\\js\\app.min.js"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\js\\app.min.js.map",
+      "PackagePath": "staticwebassets\\assets\\lib\\js\\app.min.js.map"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\js\\pages\\demo.apex-area.js",
+      "PackagePath": "staticwebassets\\assets\\lib\\js\\pages\\demo.apex-area.js"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\js\\pages\\demo.apex-bar.js",
+      "PackagePath": "staticwebassets\\assets\\lib\\js\\pages\\demo.apex-bar.js"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\js\\pages\\demo.apex-bubble.js",
+      "PackagePath": "staticwebassets\\assets\\lib\\js\\pages\\demo.apex-bubble.js"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\js\\pages\\demo.apex-candlestick.js",
+      "PackagePath": "staticwebassets\\assets\\lib\\js\\pages\\demo.apex-candlestick.js"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\js\\pages\\demo.apex-column.js",
+      "PackagePath": "staticwebassets\\assets\\lib\\js\\pages\\demo.apex-column.js"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\js\\pages\\demo.apex-heatmap.js",
+      "PackagePath": "staticwebassets\\assets\\lib\\js\\pages\\demo.apex-heatmap.js"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\js\\pages\\demo.apex-line.js",
+      "PackagePath": "staticwebassets\\assets\\lib\\js\\pages\\demo.apex-line.js"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\js\\pages\\demo.apex-mixed.js",
+      "PackagePath": "staticwebassets\\assets\\lib\\js\\pages\\demo.apex-mixed.js"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\js\\pages\\demo.apex-pie.js",
+      "PackagePath": "staticwebassets\\assets\\lib\\js\\pages\\demo.apex-pie.js"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\js\\pages\\demo.apex-radar.js",
+      "PackagePath": "staticwebassets\\assets\\lib\\js\\pages\\demo.apex-radar.js"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\js\\pages\\demo.apex-radialbar.js",
+      "PackagePath": "staticwebassets\\assets\\lib\\js\\pages\\demo.apex-radialbar.js"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\js\\pages\\demo.apex-scatter.js",
+      "PackagePath": "staticwebassets\\assets\\lib\\js\\pages\\demo.apex-scatter.js"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\js\\pages\\demo.apex-sparklines.js",
+      "PackagePath": "staticwebassets\\assets\\lib\\js\\pages\\demo.apex-sparklines.js"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\js\\pages\\demo.britechart.js",
+      "PackagePath": "staticwebassets\\assets\\lib\\js\\pages\\demo.britechart.js"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\js\\pages\\demo.calendar.js",
+      "PackagePath": "staticwebassets\\assets\\lib\\js\\pages\\demo.calendar.js"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\js\\pages\\demo.chartjs.js",
+      "PackagePath": "staticwebassets\\assets\\lib\\js\\pages\\demo.chartjs.js"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\js\\pages\\demo.customers.js",
+      "PackagePath": "staticwebassets\\assets\\lib\\js\\pages\\demo.customers.js"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\js\\pages\\demo.dashboard-analytics.js",
+      "PackagePath": "staticwebassets\\assets\\lib\\js\\pages\\demo.dashboard-analytics.js"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\js\\pages\\demo.dashboard-crm.js",
+      "PackagePath": "staticwebassets\\assets\\lib\\js\\pages\\demo.dashboard-crm.js"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\js\\pages\\demo.dashboard-projects.js",
+      "PackagePath": "staticwebassets\\assets\\lib\\js\\pages\\demo.dashboard-projects.js"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\js\\pages\\demo.dashboard.js",
+      "PackagePath": "staticwebassets\\assets\\lib\\js\\pages\\demo.dashboard.js"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\js\\pages\\demo.datatable-init.js",
+      "PackagePath": "staticwebassets\\assets\\lib\\js\\pages\\demo.datatable-init.js"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\js\\pages\\demo.form-wizard.js",
+      "PackagePath": "staticwebassets\\assets\\lib\\js\\pages\\demo.form-wizard.js"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\js\\pages\\demo.google-maps.js",
+      "PackagePath": "staticwebassets\\assets\\lib\\js\\pages\\demo.google-maps.js"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\js\\pages\\demo.inbox.js",
+      "PackagePath": "staticwebassets\\assets\\lib\\js\\pages\\demo.inbox.js"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\js\\pages\\demo.products.js",
+      "PackagePath": "staticwebassets\\assets\\lib\\js\\pages\\demo.products.js"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\js\\pages\\demo.profile.js",
+      "PackagePath": "staticwebassets\\assets\\lib\\js\\pages\\demo.profile.js"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\js\\pages\\demo.project-detail.js",
+      "PackagePath": "staticwebassets\\assets\\lib\\js\\pages\\demo.project-detail.js"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\js\\pages\\demo.project-gantt.js",
+      "PackagePath": "staticwebassets\\assets\\lib\\js\\pages\\demo.project-gantt.js"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\js\\pages\\demo.sellers.js",
+      "PackagePath": "staticwebassets\\assets\\lib\\js\\pages\\demo.sellers.js"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\js\\pages\\demo.simplemde.js",
+      "PackagePath": "staticwebassets\\assets\\lib\\js\\pages\\demo.simplemde.js"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\js\\pages\\demo.sparkline.js",
+      "PackagePath": "staticwebassets\\assets\\lib\\js\\pages\\demo.sparkline.js"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\js\\pages\\demo.summernote.js",
+      "PackagePath": "staticwebassets\\assets\\lib\\js\\pages\\demo.summernote.js"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\js\\pages\\demo.toastr.js",
+      "PackagePath": "staticwebassets\\assets\\lib\\js\\pages\\demo.toastr.js"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\js\\pages\\demo.typehead.js",
+      "PackagePath": "staticwebassets\\assets\\lib\\js\\pages\\demo.typehead.js"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\js\\pages\\demo.vector-maps.js",
+      "PackagePath": "staticwebassets\\assets\\lib\\js\\pages\\demo.vector-maps.js"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\js\\pages\\demo.widgets.js",
+      "PackagePath": "staticwebassets\\assets\\lib\\js\\pages\\demo.widgets.js"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\js\\ui\\component.chat.js",
+      "PackagePath": "staticwebassets\\assets\\lib\\js\\ui\\component.chat.js"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\js\\ui\\component.dragula.js",
+      "PackagePath": "staticwebassets\\assets\\lib\\js\\ui\\component.dragula.js"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\js\\ui\\component.fileupload.js",
+      "PackagePath": "staticwebassets\\assets\\lib\\js\\ui\\component.fileupload.js"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\js\\ui\\component.range-slider.js",
+      "PackagePath": "staticwebassets\\assets\\lib\\js\\ui\\component.range-slider.js"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\js\\ui\\component.rating.js",
+      "PackagePath": "staticwebassets\\assets\\lib\\js\\ui\\component.rating.js"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\js\\ui\\component.scrollbar.js",
+      "PackagePath": "staticwebassets\\assets\\lib\\js\\ui\\component.scrollbar.js"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\js\\ui\\component.todo.js",
+      "PackagePath": "staticwebassets\\assets\\lib\\js\\ui\\component.todo.js"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\js\\vendor.js",
+      "PackagePath": "staticwebassets\\assets\\lib\\js\\vendor.js"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\js\\vendor.min.js",
+      "PackagePath": "staticwebassets\\assets\\lib\\js\\vendor.min.js"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\js\\vendor.min.js.map",
+      "PackagePath": "staticwebassets\\assets\\lib\\js\\vendor.min.js.map"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\js\\vendor\\Chart.bundle.min.js",
+      "PackagePath": "staticwebassets\\assets\\lib\\js\\vendor\\Chart.bundle.min.js"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\js\\vendor\\apexcharts.min.js",
+      "PackagePath": "staticwebassets\\assets\\lib\\js\\vendor\\apexcharts.min.js"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\js\\vendor\\britecharts.min.js",
+      "PackagePath": "staticwebassets\\assets\\lib\\js\\vendor\\britecharts.min.js"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\js\\vendor\\buttons.bootstrap4.min.js",
+      "PackagePath": "staticwebassets\\assets\\lib\\js\\vendor\\buttons.bootstrap4.min.js"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\js\\vendor\\buttons.flash.min.js",
+      "PackagePath": "staticwebassets\\assets\\lib\\js\\vendor\\buttons.flash.min.js"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\js\\vendor\\buttons.html5.min.js",
+      "PackagePath": "staticwebassets\\assets\\lib\\js\\vendor\\buttons.html5.min.js"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\js\\vendor\\buttons.print.min.js",
+      "PackagePath": "staticwebassets\\assets\\lib\\js\\vendor\\buttons.print.min.js"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\js\\vendor\\d3.min.js",
+      "PackagePath": "staticwebassets\\assets\\lib\\js\\vendor\\d3.min.js"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\js\\vendor\\dataTables.bootstrap4.js",
+      "PackagePath": "staticwebassets\\assets\\lib\\js\\vendor\\dataTables.bootstrap4.js"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\js\\vendor\\dataTables.buttons.min.js",
+      "PackagePath": "staticwebassets\\assets\\lib\\js\\vendor\\dataTables.buttons.min.js"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\js\\vendor\\dataTables.checkboxes.min.js",
+      "PackagePath": "staticwebassets\\assets\\lib\\js\\vendor\\dataTables.checkboxes.min.js"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\js\\vendor\\dataTables.keyTable.min.js",
+      "PackagePath": "staticwebassets\\assets\\lib\\js\\vendor\\dataTables.keyTable.min.js"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\js\\vendor\\dataTables.responsive.min.js",
+      "PackagePath": "staticwebassets\\assets\\lib\\js\\vendor\\dataTables.responsive.min.js"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\js\\vendor\\dataTables.select.min.js",
+      "PackagePath": "staticwebassets\\assets\\lib\\js\\vendor\\dataTables.select.min.js"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\js\\vendor\\dragula.min.js",
+      "PackagePath": "staticwebassets\\assets\\lib\\js\\vendor\\dragula.min.js"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\js\\vendor\\dropzone.min.js",
+      "PackagePath": "staticwebassets\\assets\\lib\\js\\vendor\\dropzone.min.js"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\js\\vendor\\frappe-gantt.min.js",
+      "PackagePath": "staticwebassets\\assets\\lib\\js\\vendor\\frappe-gantt.min.js"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\js\\vendor\\fullcalendar.min.js",
+      "PackagePath": "staticwebassets\\assets\\lib\\js\\vendor\\fullcalendar.min.js"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\js\\vendor\\gmaps.min.js",
+      "PackagePath": "staticwebassets\\assets\\lib\\js\\vendor\\gmaps.min.js"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\js\\vendor\\handlebars.min.js",
+      "PackagePath": "staticwebassets\\assets\\lib\\js\\vendor\\handlebars.min.js"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\js\\vendor\\ion.rangeSlider.min.js",
+      "PackagePath": "staticwebassets\\assets\\lib\\js\\vendor\\ion.rangeSlider.min.js"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\js\\vendor\\jquery-jvectormap-1.2.2.min.js",
+      "PackagePath": "staticwebassets\\assets\\lib\\js\\vendor\\jquery-jvectormap-1.2.2.min.js"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\js\\vendor\\jquery-jvectormap-au-mill-en.js",
+      "PackagePath": "staticwebassets\\assets\\lib\\js\\vendor\\jquery-jvectormap-au-mill-en.js"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\js\\vendor\\jquery-jvectormap-ca-lcc-en.js",
+      "PackagePath": "staticwebassets\\assets\\lib\\js\\vendor\\jquery-jvectormap-ca-lcc-en.js"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\js\\vendor\\jquery-jvectormap-es-merc.js",
+      "PackagePath": "staticwebassets\\assets\\lib\\js\\vendor\\jquery-jvectormap-es-merc.js"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\js\\vendor\\jquery-jvectormap-es-mill.js",
+      "PackagePath": "staticwebassets\\assets\\lib\\js\\vendor\\jquery-jvectormap-es-mill.js"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\js\\vendor\\jquery-jvectormap-europe-mill-en.js",
+      "PackagePath": "staticwebassets\\assets\\lib\\js\\vendor\\jquery-jvectormap-europe-mill-en.js"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\js\\vendor\\jquery-jvectormap-fr-merc-en.js",
+      "PackagePath": "staticwebassets\\assets\\lib\\js\\vendor\\jquery-jvectormap-fr-merc-en.js"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\js\\vendor\\jquery-jvectormap-in-mill-en.js",
+      "PackagePath": "staticwebassets\\assets\\lib\\js\\vendor\\jquery-jvectormap-in-mill-en.js"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\js\\vendor\\jquery-jvectormap-uk-mill-en.js",
+      "PackagePath": "staticwebassets\\assets\\lib\\js\\vendor\\jquery-jvectormap-uk-mill-en.js"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\js\\vendor\\jquery-jvectormap-us-il-chicago-mill-en.js",
+      "PackagePath": "staticwebassets\\assets\\lib\\js\\vendor\\jquery-jvectormap-us-il-chicago-mill-en.js"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\js\\vendor\\jquery-jvectormap-us-merc-en.js",
+      "PackagePath": "staticwebassets\\assets\\lib\\js\\vendor\\jquery-jvectormap-us-merc-en.js"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\js\\vendor\\jquery-jvectormap-world-mill-en.js",
+      "PackagePath": "staticwebassets\\assets\\lib\\js\\vendor\\jquery-jvectormap-world-mill-en.js"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\js\\vendor\\jquery-ui.min.js",
+      "PackagePath": "staticwebassets\\assets\\lib\\js\\vendor\\jquery-ui.min.js"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\js\\vendor\\jquery.dataTables.min.js",
+      "PackagePath": "staticwebassets\\assets\\lib\\js\\vendor\\jquery.dataTables.min.js"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\js\\vendor\\jquery.rateit.min.js",
+      "PackagePath": "staticwebassets\\assets\\lib\\js\\vendor\\jquery.rateit.min.js"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\js\\vendor\\jquery.sparkline.min.js",
+      "PackagePath": "staticwebassets\\assets\\lib\\js\\vendor\\jquery.sparkline.min.js"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\js\\vendor\\responsive.bootstrap4.min.js",
+      "PackagePath": "staticwebassets\\assets\\lib\\js\\vendor\\responsive.bootstrap4.min.js"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\js\\vendor\\simplemde.min.js",
+      "PackagePath": "staticwebassets\\assets\\lib\\js\\vendor\\simplemde.min.js"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\js\\vendor\\summernote-bs4.min.js",
+      "PackagePath": "staticwebassets\\assets\\lib\\js\\vendor\\summernote-bs4.min.js"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\assets\\lib\\js\\vendor\\typeahead.bundle.min.js",
+      "PackagePath": "staticwebassets\\assets\\lib\\js\\vendor\\typeahead.bundle.min.js"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\fa-brands-400.5d18d427c08f12c3.ttf",
+      "PackagePath": "staticwebassets\\fa-brands-400.5d18d427c08f12c3.ttf"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\fa-brands-400.87587a681474fe69.woff2",
+      "PackagePath": "staticwebassets\\fa-brands-400.87587a681474fe69.woff2"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\fa-regular-400.3ccdbd3d093918cb.woff2",
+      "PackagePath": "staticwebassets\\fa-regular-400.3ccdbd3d093918cb.woff2"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\fa-regular-400.81482cd4d93fbfd4.ttf",
+      "PackagePath": "staticwebassets\\fa-regular-400.81482cd4d93fbfd4.ttf"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\fa-solid-900.0b0cc8a6df2a4fc7.woff2",
+      "PackagePath": "staticwebassets\\fa-solid-900.0b0cc8a6df2a4fc7.woff2"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\fa-solid-900.69d3141ae4b2f721.ttf",
+      "PackagePath": "staticwebassets\\fa-solid-900.69d3141ae4b2f721.ttf"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\fa-v4compatibility.0e21f5b1dff572c4.woff2",
+      "PackagePath": "staticwebassets\\fa-v4compatibility.0e21f5b1dff572c4.woff2"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\fa-v4compatibility.2c070fd29a39f685.ttf",
+      "PackagePath": "staticwebassets\\fa-v4compatibility.2c070fd29a39f685.ttf"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\favicon.ico",
+      "PackagePath": "staticwebassets\\favicon.ico"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\index.html",
+      "PackagePath": "staticwebassets\\index.html"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\main.2b7a8de9ad0f56b5.js",
+      "PackagePath": "staticwebassets\\main.2b7a8de9ad0f56b5.js"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\main.eb4d2f003256b206.js",
+      "PackagePath": "staticwebassets\\main.eb4d2f003256b206.js"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\polyfills.91240b52e475c31e.js",
+      "PackagePath": "staticwebassets\\polyfills.91240b52e475c31e.js"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\runtime.f8787fec050c24b0.js",
+      "PackagePath": "staticwebassets\\runtime.f8787fec050c24b0.js"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\scripts.ec12f0ac99c3a6e6.js",
+      "PackagePath": "staticwebassets\\scripts.ec12f0ac99c3a6e6.js"
+    },
+    {
+      "Id": "D:\\angular\\MotorRental\\MotorRental.API-master\\MotorRental.Infrastructure.Presentation\\wwwroot\\styles.eae88f0995c26789.css",
+      "PackagePath": "staticwebassets\\styles.eae88f0995c26789.css"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.MotorRental.Infrastructure.Presentation.Microsoft.AspNetCore.StaticWebAssetEndpoints.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssetEndpoints.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.MotorRental.Infrastructure.Presentation.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.MotorRental.Infrastructure.Presentation.props",
+      "PackagePath": "build\\MotorRental.Infrastructure.Presentation.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.MotorRental.Infrastructure.Presentation.props",
+      "PackagePath": "buildMultiTargeting\\MotorRental.Infrastructure.Presentation.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.MotorRental.Infrastructure.Presentation.props",
+      "PackagePath": "buildTransitive\\MotorRental.Infrastructure.Presentation.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

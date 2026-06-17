@@ -1,0 +1,1093 @@
+Using launch settings from D:\angular\MotorRental.API-master\MotorRental.Infrastructure.Presentation\Properties\launchSettings.json...
+Building...
+D:\angular\MotorRental.API-master\MotorRental.Application\MotorRental.UseCase.csproj : warning NU1902: Package 'System.IdentityModel.Tokens.Jwt' 6.31.0 has a known moderate severity vulnerability, https://github.com/advisories/GHSA-59j7-ghrg-fj52 [D:\angular\MotorRental.API-master\MotorRental.Infrastructure.Presentation\MotorRental.Infrastructure.Presentation.csproj]
+D:\angular\MotorRental.API-master\MotorRental.Infrastructure.Presentation\MotorRental.Infrastructure.Presentation.csproj : warning NU1903: Package 'AutoMapper' 11.0.1 has a known high severity vulnerability, https://github.com/advisories/GHSA-rvv3-g6hj-g44x
+D:\angular\MotorRental.API-master\MotorRental.Infrastructure.Presentation\MotorRental.Infrastructure.Presentation.csproj : warning NU1902: Package 'System.IdentityModel.Tokens.Jwt' 6.31.0 has a known moderate severity vulnerability, https://github.com/advisories/GHSA-59j7-ghrg-fj52
+D:\angular\MotorRental.API-master\MotorRental.Infrastructure.Presentation\MotorRental.Infrastructure.Presentation.csproj : warning NU1903: Package 'AutoMapper' 11.0.1 has a known high severity vulnerability, https://github.com/advisories/GHSA-rvv3-g6hj-g44x
+D:\angular\MotorRental.API-master\MotorRental.Infrastructure.Presentation\MotorRental.Infrastructure.Presentation.csproj : warning NU1902: Package 'System.IdentityModel.Tokens.Jwt' 6.31.0 has a known moderate severity vulnerability, https://github.com/advisories/GHSA-59j7-ghrg-fj52
+D:\angular\MotorRental.API-master\MotorRental.Application\MotorRental.UseCase.csproj : warning NU1902: Package 'System.IdentityModel.Tokens.Jwt' 6.31.0 has a known moderate severity vulnerability, https://github.com/advisories/GHSA-59j7-ghrg-fj52
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (8ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT 1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (6ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT OBJECT_ID(N'[__EFMigrationsHistory]');
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT 1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT OBJECT_ID(N'[__EFMigrationsHistory]');
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT [MigrationId], [ProductVersion]
+      FROM [__EFMigrationsHistory]
+      ORDER BY [MigrationId];
+info: Microsoft.EntityFrameworkCore.Migrations[20405]
+      No migrations were applied. The database is already up to date.
+warn: Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServer[8]
+      The ASP.NET Core developer certificate is not trusted. For information about trusting the ASP.NET Core developer certificate, see https://aka.ms/aspnet/https-trust-dev-cert.
+info: Microsoft.Hosting.Lifetime[14]
+      Now listening on: https://localhost:7225
+info: Microsoft.Hosting.Lifetime[14]
+      Now listening on: http://localhost:5043
+info: Microsoft.Hosting.Lifetime[0]
+      Application started. Press Ctrl+C to shut down.
+info: Microsoft.Hosting.Lifetime[0]
+      Hosting environment: Development
+info: Microsoft.Hosting.Lifetime[0]
+      Content root path: D:\angular\MotorRental.API-master\MotorRental.Infrastructure.Presentation
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (15ms) [Parameters=[@__p_0='?' (DbType = Int32), @__p_1='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT [m].[Id], [m].[Name], [m].[Type], [m].[Color], [m].[status], [m].[PriceDay], [m].[PriceWeek], [m].[PriceMonth], [m].[LicensePlate], [m].[MotorbikeAvatar], [a0].[Id], [a0].[Name], [a0].[PhoneNumber], [c0].[Id], [c0].[Name]
+      FROM [Motorbikes] AS [m]
+      LEFT JOIN [AspNetUsers] AS [a] ON [m].[UserId] = [a].[Id]
+      INNER JOIN [AspNetUsers] AS [a0] ON [a].[Id] = [a0].[Id]
+      INNER JOIN [Companies] AS [c] ON [m].[CompanyId] = [c].[Id]
+      INNER JOIN [Companies] AS [c0] ON [c].[Id] = [c0].[Id]
+      ORDER BY [m].[Name]
+      OFFSET @__p_0 ROWS FETCH NEXT @__p_1 ROWS ONLY
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT [c].[Id], [c].[Name]
+      FROM [Companies] AS [c]
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (2ms) [Parameters=[@__normalizedEmail_0='?' (Size = 256)], CommandType='Text', CommandTimeout='30']
+      SELECT TOP(2) [a].[Id], [a].[AccessFailedCount], [a].[ConcurrencyStamp], [a].[CreatedAt], [a].[Email], [a].[EmailConfirmed], [a].[IdentityImageBack], [a].[IdentityImagePre], [a].[IdentityNumber], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[Name], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UrlAvatar], [a].[UserName]
+      FROM [AspNetUsers] AS [a]
+      WHERE [a].[NormalizedEmail] = @__normalizedEmail_0
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (3ms) [Parameters=[@__userId_0='?' (Size = 450)], CommandType='Text', CommandTimeout='30']
+      SELECT [a0].[Name]
+      FROM [AspNetUserRoles] AS [a]
+      INNER JOIN [AspNetRoles] AS [a0] ON [a].[RoleId] = [a0].[Id]
+      WHERE [a].[UserId] = @__userId_0
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (2ms) [Parameters=[@__normalizedEmail_0='?' (Size = 256)], CommandType='Text', CommandTimeout='30']
+      SELECT TOP(2) [a].[Id], [a].[AccessFailedCount], [a].[ConcurrencyStamp], [a].[CreatedAt], [a].[Email], [a].[EmailConfirmed], [a].[IdentityImageBack], [a].[IdentityImagePre], [a].[IdentityNumber], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[Name], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UrlAvatar], [a].[UserName]
+      FROM [AspNetUsers] AS [a]
+      WHERE [a].[NormalizedEmail] = @__normalizedEmail_0
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__normalizedEmail_0='?' (Size = 256)], CommandType='Text', CommandTimeout='30']
+      SELECT TOP(2) [a].[Id], [a].[AccessFailedCount], [a].[ConcurrencyStamp], [a].[CreatedAt], [a].[Email], [a].[EmailConfirmed], [a].[IdentityImageBack], [a].[IdentityImagePre], [a].[IdentityNumber], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[Name], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UrlAvatar], [a].[UserName]
+      FROM [AspNetUsers] AS [a]
+      WHERE [a].[NormalizedEmail] = @__normalizedEmail_0
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__normalizedEmail_0='?' (Size = 256)], CommandType='Text', CommandTimeout='30']
+      SELECT TOP(2) [a].[Id], [a].[AccessFailedCount], [a].[ConcurrencyStamp], [a].[CreatedAt], [a].[Email], [a].[EmailConfirmed], [a].[IdentityImageBack], [a].[IdentityImagePre], [a].[IdentityNumber], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[Name], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UrlAvatar], [a].[UserName]
+      FROM [AspNetUsers] AS [a]
+      WHERE [a].[NormalizedEmail] = @__normalizedEmail_0
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__normalizedEmail_0='?' (Size = 256)], CommandType='Text', CommandTimeout='30']
+      SELECT TOP(2) [a].[Id], [a].[AccessFailedCount], [a].[ConcurrencyStamp], [a].[CreatedAt], [a].[Email], [a].[EmailConfirmed], [a].[IdentityImageBack], [a].[IdentityImagePre], [a].[IdentityNumber], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[Name], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UrlAvatar], [a].[UserName]
+      FROM [AspNetUsers] AS [a]
+      WHERE [a].[NormalizedEmail] = @__normalizedEmail_0
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__normalizedEmail_0='?' (Size = 256)], CommandType='Text', CommandTimeout='30']
+      SELECT TOP(2) [a].[Id], [a].[AccessFailedCount], [a].[ConcurrencyStamp], [a].[CreatedAt], [a].[Email], [a].[EmailConfirmed], [a].[IdentityImageBack], [a].[IdentityImagePre], [a].[IdentityNumber], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[Name], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UrlAvatar], [a].[UserName]
+      FROM [AspNetUsers] AS [a]
+      WHERE [a].[NormalizedEmail] = @__normalizedEmail_0
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__normalizedEmail_0='?' (Size = 256)], CommandType='Text', CommandTimeout='30']
+      SELECT TOP(2) [a].[Id], [a].[AccessFailedCount], [a].[ConcurrencyStamp], [a].[CreatedAt], [a].[Email], [a].[EmailConfirmed], [a].[IdentityImageBack], [a].[IdentityImagePre], [a].[IdentityNumber], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[Name], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UrlAvatar], [a].[UserName]
+      FROM [AspNetUsers] AS [a]
+      WHERE [a].[NormalizedEmail] = @__normalizedEmail_0
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__normalizedEmail_0='?' (Size = 256)], CommandType='Text', CommandTimeout='30']
+      SELECT TOP(2) [a].[Id], [a].[AccessFailedCount], [a].[ConcurrencyStamp], [a].[CreatedAt], [a].[Email], [a].[EmailConfirmed], [a].[IdentityImageBack], [a].[IdentityImagePre], [a].[IdentityNumber], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[Name], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UrlAvatar], [a].[UserName]
+      FROM [AspNetUsers] AS [a]
+      WHERE [a].[NormalizedEmail] = @__normalizedEmail_0
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__normalizedEmail_0='?' (Size = 256)], CommandType='Text', CommandTimeout='30']
+      SELECT TOP(2) [a].[Id], [a].[AccessFailedCount], [a].[ConcurrencyStamp], [a].[CreatedAt], [a].[Email], [a].[EmailConfirmed], [a].[IdentityImageBack], [a].[IdentityImagePre], [a].[IdentityNumber], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[Name], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UrlAvatar], [a].[UserName]
+      FROM [AspNetUsers] AS [a]
+      WHERE [a].[NormalizedEmail] = @__normalizedEmail_0
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__normalizedEmail_0='?' (Size = 256)], CommandType='Text', CommandTimeout='30']
+      SELECT TOP(2) [a].[Id], [a].[AccessFailedCount], [a].[ConcurrencyStamp], [a].[CreatedAt], [a].[Email], [a].[EmailConfirmed], [a].[IdentityImageBack], [a].[IdentityImagePre], [a].[IdentityNumber], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[Name], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UrlAvatar], [a].[UserName]
+      FROM [AspNetUsers] AS [a]
+      WHERE [a].[NormalizedEmail] = @__normalizedEmail_0
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__normalizedEmail_0='?' (Size = 256)], CommandType='Text', CommandTimeout='30']
+      SELECT TOP(2) [a].[Id], [a].[AccessFailedCount], [a].[ConcurrencyStamp], [a].[CreatedAt], [a].[Email], [a].[EmailConfirmed], [a].[IdentityImageBack], [a].[IdentityImagePre], [a].[IdentityNumber], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[Name], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UrlAvatar], [a].[UserName]
+      FROM [AspNetUsers] AS [a]
+      WHERE [a].[NormalizedEmail] = @__normalizedEmail_0
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__normalizedEmail_0='?' (Size = 256)], CommandType='Text', CommandTimeout='30']
+      SELECT TOP(2) [a].[Id], [a].[AccessFailedCount], [a].[ConcurrencyStamp], [a].[CreatedAt], [a].[Email], [a].[EmailConfirmed], [a].[IdentityImageBack], [a].[IdentityImagePre], [a].[IdentityNumber], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[Name], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UrlAvatar], [a].[UserName]
+      FROM [AspNetUsers] AS [a]
+      WHERE [a].[NormalizedEmail] = @__normalizedEmail_0
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__normalizedEmail_0='?' (Size = 256)], CommandType='Text', CommandTimeout='30']
+      SELECT TOP(2) [a].[Id], [a].[AccessFailedCount], [a].[ConcurrencyStamp], [a].[CreatedAt], [a].[Email], [a].[EmailConfirmed], [a].[IdentityImageBack], [a].[IdentityImagePre], [a].[IdentityNumber], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[Name], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UrlAvatar], [a].[UserName]
+      FROM [AspNetUsers] AS [a]
+      WHERE [a].[NormalizedEmail] = @__normalizedEmail_0
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (2ms) [Parameters=[@__userId_0='?' (Size = 450)], CommandType='Text', CommandTimeout='30']
+      SELECT [a0].[Name]
+      FROM [AspNetUserRoles] AS [a]
+      INNER JOIN [AspNetRoles] AS [a0] ON [a].[RoleId] = [a0].[Id]
+      WHERE [a].[UserId] = @__userId_0
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__normalizedEmail_0='?' (Size = 256)], CommandType='Text', CommandTimeout='30']
+      SELECT TOP(2) [a].[Id], [a].[AccessFailedCount], [a].[ConcurrencyStamp], [a].[CreatedAt], [a].[Email], [a].[EmailConfirmed], [a].[IdentityImageBack], [a].[IdentityImagePre], [a].[IdentityNumber], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[Name], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UrlAvatar], [a].[UserName]
+      FROM [AspNetUsers] AS [a]
+      WHERE [a].[NormalizedEmail] = @__normalizedEmail_0
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__userId_0='?' (Size = 450)], CommandType='Text', CommandTimeout='30']
+      SELECT [a0].[Name]
+      FROM [AspNetUserRoles] AS [a]
+      INNER JOIN [AspNetRoles] AS [a0] ON [a].[RoleId] = [a0].[Id]
+      WHERE [a].[UserId] = @__userId_0
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__normalizedEmail_0='?' (Size = 256)], CommandType='Text', CommandTimeout='30']
+      SELECT TOP(2) [a].[Id], [a].[AccessFailedCount], [a].[ConcurrencyStamp], [a].[CreatedAt], [a].[Email], [a].[EmailConfirmed], [a].[IdentityImageBack], [a].[IdentityImagePre], [a].[IdentityNumber], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[Name], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UrlAvatar], [a].[UserName]
+      FROM [AspNetUsers] AS [a]
+      WHERE [a].[NormalizedEmail] = @__normalizedEmail_0
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__userId_0='?' (Size = 450)], CommandType='Text', CommandTimeout='30']
+      SELECT [a0].[Name]
+      FROM [AspNetUserRoles] AS [a]
+      INNER JOIN [AspNetRoles] AS [a0] ON [a].[RoleId] = [a0].[Id]
+      WHERE [a].[UserId] = @__userId_0
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__normalizedEmail_0='?' (Size = 256)], CommandType='Text', CommandTimeout='30']
+      SELECT TOP(2) [a].[Id], [a].[AccessFailedCount], [a].[ConcurrencyStamp], [a].[CreatedAt], [a].[Email], [a].[EmailConfirmed], [a].[IdentityImageBack], [a].[IdentityImagePre], [a].[IdentityNumber], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[Name], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UrlAvatar], [a].[UserName]
+      FROM [AspNetUsers] AS [a]
+      WHERE [a].[NormalizedEmail] = @__normalizedEmail_0
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__userId_0='?' (Size = 450)], CommandType='Text', CommandTimeout='30']
+      SELECT [a0].[Name]
+      FROM [AspNetUserRoles] AS [a]
+      INNER JOIN [AspNetRoles] AS [a0] ON [a].[RoleId] = [a0].[Id]
+      WHERE [a].[UserId] = @__userId_0
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__normalizedEmail_0='?' (Size = 256)], CommandType='Text', CommandTimeout='30']
+      SELECT TOP(2) [a].[Id], [a].[AccessFailedCount], [a].[ConcurrencyStamp], [a].[CreatedAt], [a].[Email], [a].[EmailConfirmed], [a].[IdentityImageBack], [a].[IdentityImagePre], [a].[IdentityNumber], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[Name], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UrlAvatar], [a].[UserName]
+      FROM [AspNetUsers] AS [a]
+      WHERE [a].[NormalizedEmail] = @__normalizedEmail_0
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__userId_0='?' (Size = 450)], CommandType='Text', CommandTimeout='30']
+      SELECT [a0].[Name]
+      FROM [AspNetUserRoles] AS [a]
+      INNER JOIN [AspNetRoles] AS [a0] ON [a].[RoleId] = [a0].[Id]
+      WHERE [a].[UserId] = @__userId_0
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__normalizedEmail_0='?' (Size = 256)], CommandType='Text', CommandTimeout='30']
+      SELECT TOP(2) [a].[Id], [a].[AccessFailedCount], [a].[ConcurrencyStamp], [a].[CreatedAt], [a].[Email], [a].[EmailConfirmed], [a].[IdentityImageBack], [a].[IdentityImagePre], [a].[IdentityNumber], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[Name], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UrlAvatar], [a].[UserName]
+      FROM [AspNetUsers] AS [a]
+      WHERE [a].[NormalizedEmail] = @__normalizedEmail_0
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__userId_0='?' (Size = 450)], CommandType='Text', CommandTimeout='30']
+      SELECT [a0].[Name]
+      FROM [AspNetUserRoles] AS [a]
+      INNER JOIN [AspNetRoles] AS [a0] ON [a].[RoleId] = [a0].[Id]
+      WHERE [a].[UserId] = @__userId_0
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__normalizedEmail_0='?' (Size = 256)], CommandType='Text', CommandTimeout='30']
+      SELECT TOP(2) [a].[Id], [a].[AccessFailedCount], [a].[ConcurrencyStamp], [a].[CreatedAt], [a].[Email], [a].[EmailConfirmed], [a].[IdentityImageBack], [a].[IdentityImagePre], [a].[IdentityNumber], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[Name], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UrlAvatar], [a].[UserName]
+      FROM [AspNetUsers] AS [a]
+      WHERE [a].[NormalizedEmail] = @__normalizedEmail_0
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__userId_0='?' (Size = 450)], CommandType='Text', CommandTimeout='30']
+      SELECT [a0].[Name]
+      FROM [AspNetUserRoles] AS [a]
+      INNER JOIN [AspNetRoles] AS [a0] ON [a].[RoleId] = [a0].[Id]
+      WHERE [a].[UserId] = @__userId_0
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__normalizedEmail_0='?' (Size = 256)], CommandType='Text', CommandTimeout='30']
+      SELECT TOP(2) [a].[Id], [a].[AccessFailedCount], [a].[ConcurrencyStamp], [a].[CreatedAt], [a].[Email], [a].[EmailConfirmed], [a].[IdentityImageBack], [a].[IdentityImagePre], [a].[IdentityNumber], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[Name], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UrlAvatar], [a].[UserName]
+      FROM [AspNetUsers] AS [a]
+      WHERE [a].[NormalizedEmail] = @__normalizedEmail_0
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__userId_0='?' (Size = 450)], CommandType='Text', CommandTimeout='30']
+      SELECT [a0].[Name]
+      FROM [AspNetUserRoles] AS [a]
+      INNER JOIN [AspNetRoles] AS [a0] ON [a].[RoleId] = [a0].[Id]
+      WHERE [a].[UserId] = @__userId_0
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__normalizedEmail_0='?' (Size = 256)], CommandType='Text', CommandTimeout='30']
+      SELECT TOP(2) [a].[Id], [a].[AccessFailedCount], [a].[ConcurrencyStamp], [a].[CreatedAt], [a].[Email], [a].[EmailConfirmed], [a].[IdentityImageBack], [a].[IdentityImagePre], [a].[IdentityNumber], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[Name], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UrlAvatar], [a].[UserName]
+      FROM [AspNetUsers] AS [a]
+      WHERE [a].[NormalizedEmail] = @__normalizedEmail_0
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__userId_0='?' (Size = 450)], CommandType='Text', CommandTimeout='30']
+      SELECT [a0].[Name]
+      FROM [AspNetUserRoles] AS [a]
+      INNER JOIN [AspNetRoles] AS [a0] ON [a].[RoleId] = [a0].[Id]
+      WHERE [a].[UserId] = @__userId_0
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (4ms) [Parameters=[@__p_0='?' (DbType = Int32), @__p_1='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT [m].[Id], [m].[Name], [m].[Type], [m].[Color], [m].[status], [m].[PriceDay], [m].[PriceWeek], [m].[PriceMonth], [m].[LicensePlate], [m].[MotorbikeAvatar], [a0].[Id], [a0].[Name], [a0].[PhoneNumber], [c0].[Id], [c0].[Name]
+      FROM [Motorbikes] AS [m]
+      LEFT JOIN [AspNetUsers] AS [a] ON [m].[UserId] = [a].[Id]
+      INNER JOIN [AspNetUsers] AS [a0] ON [a].[Id] = [a0].[Id]
+      INNER JOIN [Companies] AS [c] ON [m].[CompanyId] = [c].[Id]
+      INNER JOIN [Companies] AS [c0] ON [c].[Id] = [c0].[Id]
+      ORDER BY [m].[Name]
+      OFFSET @__p_0 ROWS FETCH NEXT @__p_1 ROWS ONLY
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (4ms) [Parameters=[@__ToLower_0_rewritten='?' (Size = 4000), @__p_1='?' (DbType = Int32), @__p_2='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT [m].[Id], [m].[Name], [m].[Type], [m].[Color], [m].[status], [m].[PriceDay], [m].[PriceWeek], [m].[PriceMonth], [m].[LicensePlate], [m].[MotorbikeAvatar], [a0].[Id], [a0].[Name], [a0].[PhoneNumber], [c0].[Id], [c0].[Name]
+      FROM [Motorbikes] AS [m]
+      LEFT JOIN [AspNetUsers] AS [a] ON [m].[UserId] = [a].[Id]
+      INNER JOIN [AspNetUsers] AS [a0] ON [a].[Id] = [a0].[Id]
+      INNER JOIN [Companies] AS [c] ON [m].[CompanyId] = [c].[Id]
+      INNER JOIN [Companies] AS [c0] ON [c].[Id] = [c0].[Id]
+      WHERE LOWER([m].[Name]) LIKE @__ToLower_0_rewritten ESCAPE N'\'
+      ORDER BY [m].[Name]
+      OFFSET @__p_1 ROWS FETCH NEXT @__p_2 ROWS ONLY
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__ToLower_0_rewritten='?' (Size = 4000), @__p_1='?' (DbType = Int32), @__p_2='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT [m].[Id], [m].[Name], [m].[Type], [m].[Color], [m].[status], [m].[PriceDay], [m].[PriceWeek], [m].[PriceMonth], [m].[LicensePlate], [m].[MotorbikeAvatar], [a0].[Id], [a0].[Name], [a0].[PhoneNumber], [c0].[Id], [c0].[Name]
+      FROM [Motorbikes] AS [m]
+      LEFT JOIN [AspNetUsers] AS [a] ON [m].[UserId] = [a].[Id]
+      INNER JOIN [AspNetUsers] AS [a0] ON [a].[Id] = [a0].[Id]
+      INNER JOIN [Companies] AS [c] ON [m].[CompanyId] = [c].[Id]
+      INNER JOIN [Companies] AS [c0] ON [c].[Id] = [c0].[Id]
+      WHERE LOWER([m].[Name]) LIKE @__ToLower_0_rewritten ESCAPE N'\'
+      ORDER BY [m].[Name]
+      OFFSET @__p_1 ROWS FETCH NEXT @__p_2 ROWS ONLY
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__ToLower_0_rewritten='?' (Size = 4000), @__p_1='?' (DbType = Int32), @__p_2='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT [m].[Id], [m].[Name], [m].[Type], [m].[Color], [m].[status], [m].[PriceDay], [m].[PriceWeek], [m].[PriceMonth], [m].[LicensePlate], [m].[MotorbikeAvatar], [a0].[Id], [a0].[Name], [a0].[PhoneNumber], [c0].[Id], [c0].[Name]
+      FROM [Motorbikes] AS [m]
+      LEFT JOIN [AspNetUsers] AS [a] ON [m].[UserId] = [a].[Id]
+      INNER JOIN [AspNetUsers] AS [a0] ON [a].[Id] = [a0].[Id]
+      INNER JOIN [Companies] AS [c] ON [m].[CompanyId] = [c].[Id]
+      INNER JOIN [Companies] AS [c0] ON [c].[Id] = [c0].[Id]
+      WHERE LOWER([m].[Name]) LIKE @__ToLower_0_rewritten ESCAPE N'\'
+      ORDER BY [m].[Name]
+      OFFSET @__p_1 ROWS FETCH NEXT @__p_2 ROWS ONLY
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (3ms) [Parameters=[@__p_0='?' (DbType = Int32), @__p_1='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT [m].[Id], [m].[Name], [m].[Type], [m].[Color], [m].[status], [m].[PriceDay], [m].[PriceWeek], [m].[PriceMonth], [m].[LicensePlate], [m].[MotorbikeAvatar], [a0].[Id], [a0].[Name], [a0].[PhoneNumber], [c0].[Id], [c0].[Name]
+      FROM [Motorbikes] AS [m]
+      LEFT JOIN [AspNetUsers] AS [a] ON [m].[UserId] = [a].[Id]
+      INNER JOIN [AspNetUsers] AS [a0] ON [a].[Id] = [a0].[Id]
+      INNER JOIN [Companies] AS [c] ON [m].[CompanyId] = [c].[Id]
+      INNER JOIN [Companies] AS [c0] ON [c].[Id] = [c0].[Id]
+      ORDER BY [m].[Name]
+      OFFSET @__p_0 ROWS FETCH NEXT @__p_1 ROWS ONLY
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__p_0='?' (DbType = Int32), @__p_1='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT [m].[Id], [m].[Name], [m].[Type], [m].[Color], [m].[status], [m].[PriceDay], [m].[PriceWeek], [m].[PriceMonth], [m].[LicensePlate], [m].[MotorbikeAvatar], [a0].[Id], [a0].[Name], [a0].[PhoneNumber], [c0].[Id], [c0].[Name]
+      FROM [Motorbikes] AS [m]
+      LEFT JOIN [AspNetUsers] AS [a] ON [m].[UserId] = [a].[Id]
+      INNER JOIN [AspNetUsers] AS [a0] ON [a].[Id] = [a0].[Id]
+      INNER JOIN [Companies] AS [c] ON [m].[CompanyId] = [c].[Id]
+      INNER JOIN [Companies] AS [c0] ON [c].[Id] = [c0].[Id]
+      ORDER BY [m].[Name]
+      OFFSET @__p_0 ROWS FETCH NEXT @__p_1 ROWS ONLY
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__normalizedEmail_0='?' (Size = 256)], CommandType='Text', CommandTimeout='30']
+      SELECT TOP(2) [a].[Id], [a].[AccessFailedCount], [a].[ConcurrencyStamp], [a].[CreatedAt], [a].[Email], [a].[EmailConfirmed], [a].[IdentityImageBack], [a].[IdentityImagePre], [a].[IdentityNumber], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[Name], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UrlAvatar], [a].[UserName]
+      FROM [AspNetUsers] AS [a]
+      WHERE [a].[NormalizedEmail] = @__normalizedEmail_0
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__normalizedEmail_0='?' (Size = 256)], CommandType='Text', CommandTimeout='30']
+      SELECT TOP(2) [a].[Id], [a].[AccessFailedCount], [a].[ConcurrencyStamp], [a].[CreatedAt], [a].[Email], [a].[EmailConfirmed], [a].[IdentityImageBack], [a].[IdentityImagePre], [a].[IdentityNumber], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[Name], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UrlAvatar], [a].[UserName]
+      FROM [AspNetUsers] AS [a]
+      WHERE [a].[NormalizedEmail] = @__normalizedEmail_0
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__p_0='?' (DbType = Int32), @__p_1='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT [m].[Id], [m].[Name], [m].[Type], [m].[Color], [m].[status], [m].[PriceDay], [m].[PriceWeek], [m].[PriceMonth], [m].[LicensePlate], [m].[MotorbikeAvatar], [a0].[Id], [a0].[Name], [a0].[PhoneNumber], [c0].[Id], [c0].[Name]
+      FROM [Motorbikes] AS [m]
+      LEFT JOIN [AspNetUsers] AS [a] ON [m].[UserId] = [a].[Id]
+      INNER JOIN [AspNetUsers] AS [a0] ON [a].[Id] = [a0].[Id]
+      INNER JOIN [Companies] AS [c] ON [m].[CompanyId] = [c].[Id]
+      INNER JOIN [Companies] AS [c0] ON [c].[Id] = [c0].[Id]
+      ORDER BY [m].[Name]
+      OFFSET @__p_0 ROWS FETCH NEXT @__p_1 ROWS ONLY
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (6ms) [Parameters=[@__p_0='?' (DbType = Int32), @__p_1='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT [m].[Id], [m].[Name], [m].[Type], [m].[Color], [m].[status], [m].[PriceDay], [m].[PriceWeek], [m].[PriceMonth], [m].[LicensePlate], [m].[MotorbikeAvatar], [a0].[Id], [a0].[Name], [a0].[PhoneNumber], [c0].[Id], [c0].[Name]
+      FROM [Motorbikes] AS [m]
+      LEFT JOIN [AspNetUsers] AS [a] ON [m].[UserId] = [a].[Id]
+      INNER JOIN [AspNetUsers] AS [a0] ON [a].[Id] = [a0].[Id]
+      INNER JOIN [Companies] AS [c] ON [m].[CompanyId] = [c].[Id]
+      INNER JOIN [Companies] AS [c0] ON [c].[Id] = [c0].[Id]
+      ORDER BY [m].[Name]
+      OFFSET @__p_0 ROWS FETCH NEXT @__p_1 ROWS ONLY
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__p_0='?' (DbType = Int32), @__p_1='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT [m].[Id], [m].[Name], [m].[Type], [m].[Color], [m].[status], [m].[PriceDay], [m].[PriceWeek], [m].[PriceMonth], [m].[LicensePlate], [m].[MotorbikeAvatar], [a0].[Id], [a0].[Name], [a0].[PhoneNumber], [c0].[Id], [c0].[Name]
+      FROM [Motorbikes] AS [m]
+      LEFT JOIN [AspNetUsers] AS [a] ON [m].[UserId] = [a].[Id]
+      INNER JOIN [AspNetUsers] AS [a0] ON [a].[Id] = [a0].[Id]
+      INNER JOIN [Companies] AS [c] ON [m].[CompanyId] = [c].[Id]
+      INNER JOIN [Companies] AS [c0] ON [c].[Id] = [c0].[Id]
+      ORDER BY [m].[Name]
+      OFFSET @__p_0 ROWS FETCH NEXT @__p_1 ROWS ONLY
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__p_0='?' (DbType = Int32), @__p_1='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT [m].[Id], [m].[Name], [m].[Type], [m].[Color], [m].[status], [m].[PriceDay], [m].[PriceWeek], [m].[PriceMonth], [m].[LicensePlate], [m].[MotorbikeAvatar], [a0].[Id], [a0].[Name], [a0].[PhoneNumber], [c0].[Id], [c0].[Name]
+      FROM [Motorbikes] AS [m]
+      LEFT JOIN [AspNetUsers] AS [a] ON [m].[UserId] = [a].[Id]
+      INNER JOIN [AspNetUsers] AS [a0] ON [a].[Id] = [a0].[Id]
+      INNER JOIN [Companies] AS [c] ON [m].[CompanyId] = [c].[Id]
+      INNER JOIN [Companies] AS [c0] ON [c].[Id] = [c0].[Id]
+      ORDER BY [m].[Name]
+      OFFSET @__p_0 ROWS FETCH NEXT @__p_1 ROWS ONLY
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__p_0='?' (DbType = Int32), @__p_1='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT [m].[Id], [m].[Name], [m].[Type], [m].[Color], [m].[status], [m].[PriceDay], [m].[PriceWeek], [m].[PriceMonth], [m].[LicensePlate], [m].[MotorbikeAvatar], [a0].[Id], [a0].[Name], [a0].[PhoneNumber], [c0].[Id], [c0].[Name]
+      FROM [Motorbikes] AS [m]
+      LEFT JOIN [AspNetUsers] AS [a] ON [m].[UserId] = [a].[Id]
+      INNER JOIN [AspNetUsers] AS [a0] ON [a].[Id] = [a0].[Id]
+      INNER JOIN [Companies] AS [c] ON [m].[CompanyId] = [c].[Id]
+      INNER JOIN [Companies] AS [c0] ON [c].[Id] = [c0].[Id]
+      ORDER BY [m].[Name]
+      OFFSET @__p_0 ROWS FETCH NEXT @__p_1 ROWS ONLY
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__p_0='?' (DbType = Int32), @__p_1='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT [m].[Id], [m].[Name], [m].[Type], [m].[Color], [m].[status], [m].[PriceDay], [m].[PriceWeek], [m].[PriceMonth], [m].[LicensePlate], [m].[MotorbikeAvatar], [a0].[Id], [a0].[Name], [a0].[PhoneNumber], [c0].[Id], [c0].[Name]
+      FROM [Motorbikes] AS [m]
+      LEFT JOIN [AspNetUsers] AS [a] ON [m].[UserId] = [a].[Id]
+      INNER JOIN [AspNetUsers] AS [a0] ON [a].[Id] = [a0].[Id]
+      INNER JOIN [Companies] AS [c] ON [m].[CompanyId] = [c].[Id]
+      INNER JOIN [Companies] AS [c0] ON [c].[Id] = [c0].[Id]
+      ORDER BY [m].[Name]
+      OFFSET @__p_0 ROWS FETCH NEXT @__p_1 ROWS ONLY
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__p_0='?' (DbType = Int32), @__p_1='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT [m].[Id], [m].[Name], [m].[Type], [m].[Color], [m].[status], [m].[PriceDay], [m].[PriceWeek], [m].[PriceMonth], [m].[LicensePlate], [m].[MotorbikeAvatar], [a0].[Id], [a0].[Name], [a0].[PhoneNumber], [c0].[Id], [c0].[Name]
+      FROM [Motorbikes] AS [m]
+      LEFT JOIN [AspNetUsers] AS [a] ON [m].[UserId] = [a].[Id]
+      INNER JOIN [AspNetUsers] AS [a0] ON [a].[Id] = [a0].[Id]
+      INNER JOIN [Companies] AS [c] ON [m].[CompanyId] = [c].[Id]
+      INNER JOIN [Companies] AS [c0] ON [c].[Id] = [c0].[Id]
+      ORDER BY [m].[Name]
+      OFFSET @__p_0 ROWS FETCH NEXT @__p_1 ROWS ONLY
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__p_0='?' (DbType = Int32), @__p_1='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT [m].[Id], [m].[Name], [m].[Type], [m].[Color], [m].[status], [m].[PriceDay], [m].[PriceWeek], [m].[PriceMonth], [m].[LicensePlate], [m].[MotorbikeAvatar], [a0].[Id], [a0].[Name], [a0].[PhoneNumber], [c0].[Id], [c0].[Name]
+      FROM [Motorbikes] AS [m]
+      LEFT JOIN [AspNetUsers] AS [a] ON [m].[UserId] = [a].[Id]
+      INNER JOIN [AspNetUsers] AS [a0] ON [a].[Id] = [a0].[Id]
+      INNER JOIN [Companies] AS [c] ON [m].[CompanyId] = [c].[Id]
+      INNER JOIN [Companies] AS [c0] ON [c].[Id] = [c0].[Id]
+      ORDER BY [m].[Name]
+      OFFSET @__p_0 ROWS FETCH NEXT @__p_1 ROWS ONLY
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__p_0='?' (DbType = Int32), @__p_1='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT [m].[Id], [m].[Name], [m].[Type], [m].[Color], [m].[status], [m].[PriceDay], [m].[PriceWeek], [m].[PriceMonth], [m].[LicensePlate], [m].[MotorbikeAvatar], [a0].[Id], [a0].[Name], [a0].[PhoneNumber], [c0].[Id], [c0].[Name]
+      FROM [Motorbikes] AS [m]
+      LEFT JOIN [AspNetUsers] AS [a] ON [m].[UserId] = [a].[Id]
+      INNER JOIN [AspNetUsers] AS [a0] ON [a].[Id] = [a0].[Id]
+      INNER JOIN [Companies] AS [c] ON [m].[CompanyId] = [c].[Id]
+      INNER JOIN [Companies] AS [c0] ON [c].[Id] = [c0].[Id]
+      ORDER BY [m].[Name]
+      OFFSET @__p_0 ROWS FETCH NEXT @__p_1 ROWS ONLY
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__p_0='?' (DbType = Int32), @__p_1='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT [m].[Id], [m].[Name], [m].[Type], [m].[Color], [m].[status], [m].[PriceDay], [m].[PriceWeek], [m].[PriceMonth], [m].[LicensePlate], [m].[MotorbikeAvatar], [a0].[Id], [a0].[Name], [a0].[PhoneNumber], [c0].[Id], [c0].[Name]
+      FROM [Motorbikes] AS [m]
+      LEFT JOIN [AspNetUsers] AS [a] ON [m].[UserId] = [a].[Id]
+      INNER JOIN [AspNetUsers] AS [a0] ON [a].[Id] = [a0].[Id]
+      INNER JOIN [Companies] AS [c] ON [m].[CompanyId] = [c].[Id]
+      INNER JOIN [Companies] AS [c0] ON [c].[Id] = [c0].[Id]
+      ORDER BY [m].[Name]
+      OFFSET @__p_0 ROWS FETCH NEXT @__p_1 ROWS ONLY
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (3ms) [Parameters=[@__normalizedEmail_0='?' (Size = 256)], CommandType='Text', CommandTimeout='30']
+      SELECT TOP(2) [a].[Id], [a].[AccessFailedCount], [a].[ConcurrencyStamp], [a].[CreatedAt], [a].[Email], [a].[EmailConfirmed], [a].[IdentityImageBack], [a].[IdentityImagePre], [a].[IdentityNumber], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[Name], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UrlAvatar], [a].[UserName]
+      FROM [AspNetUsers] AS [a]
+      WHERE [a].[NormalizedEmail] = @__normalizedEmail_0
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (2ms) [Parameters=[@__userId_0='?' (Size = 450)], CommandType='Text', CommandTimeout='30']
+      SELECT [a0].[Name]
+      FROM [AspNetUserRoles] AS [a]
+      INNER JOIN [AspNetRoles] AS [a0] ON [a].[RoleId] = [a0].[Id]
+      WHERE [a].[UserId] = @__userId_0
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (3ms) [Parameters=[@__p_0='?' (DbType = Int32), @__p_1='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT [m].[Id], [m].[Name], [m].[Type], [m].[Color], [m].[status], [m].[PriceDay], [m].[PriceWeek], [m].[PriceMonth], [m].[LicensePlate], [m].[MotorbikeAvatar], [a0].[Id], [a0].[Name], [a0].[PhoneNumber], [c0].[Id], [c0].[Name]
+      FROM [Motorbikes] AS [m]
+      LEFT JOIN [AspNetUsers] AS [a] ON [m].[UserId] = [a].[Id]
+      INNER JOIN [AspNetUsers] AS [a0] ON [a].[Id] = [a0].[Id]
+      INNER JOIN [Companies] AS [c] ON [m].[CompanyId] = [c].[Id]
+      INNER JOIN [Companies] AS [c0] ON [c].[Id] = [c0].[Id]
+      ORDER BY [m].[Name]
+      OFFSET @__p_0 ROWS FETCH NEXT @__p_1 ROWS ONLY
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__p_0='?' (DbType = Int32), @__p_1='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT [m].[Id], [m].[Name], [m].[Type], [m].[Color], [m].[status], [m].[PriceDay], [m].[PriceWeek], [m].[PriceMonth], [m].[LicensePlate], [m].[MotorbikeAvatar], [a0].[Id], [a0].[Name], [a0].[PhoneNumber], [c0].[Id], [c0].[Name]
+      FROM [Motorbikes] AS [m]
+      LEFT JOIN [AspNetUsers] AS [a] ON [m].[UserId] = [a].[Id]
+      INNER JOIN [AspNetUsers] AS [a0] ON [a].[Id] = [a0].[Id]
+      INNER JOIN [Companies] AS [c] ON [m].[CompanyId] = [c].[Id]
+      INNER JOIN [Companies] AS [c0] ON [c].[Id] = [c0].[Id]
+      ORDER BY [m].[Name]
+      OFFSET @__p_0 ROWS FETCH NEXT @__p_1 ROWS ONLY
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__normalizedEmail_0='?' (Size = 256)], CommandType='Text', CommandTimeout='30']
+      SELECT TOP(2) [a].[Id], [a].[AccessFailedCount], [a].[ConcurrencyStamp], [a].[CreatedAt], [a].[Email], [a].[EmailConfirmed], [a].[IdentityImageBack], [a].[IdentityImagePre], [a].[IdentityNumber], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[Name], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UrlAvatar], [a].[UserName]
+      FROM [AspNetUsers] AS [a]
+      WHERE [a].[NormalizedEmail] = @__normalizedEmail_0
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__userId_0='?' (Size = 450)], CommandType='Text', CommandTimeout='30']
+      SELECT [a0].[Name]
+      FROM [AspNetUserRoles] AS [a]
+      INNER JOIN [AspNetRoles] AS [a0] ON [a].[RoleId] = [a0].[Id]
+      WHERE [a].[UserId] = @__userId_0
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__p_0='?' (DbType = Int32), @__p_1='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT [m].[Id], [m].[Name], [m].[Type], [m].[Color], [m].[status], [m].[PriceDay], [m].[PriceWeek], [m].[PriceMonth], [m].[LicensePlate], [m].[MotorbikeAvatar], [a0].[Id], [a0].[Name], [a0].[PhoneNumber], [c0].[Id], [c0].[Name]
+      FROM [Motorbikes] AS [m]
+      LEFT JOIN [AspNetUsers] AS [a] ON [m].[UserId] = [a].[Id]
+      INNER JOIN [AspNetUsers] AS [a0] ON [a].[Id] = [a0].[Id]
+      INNER JOIN [Companies] AS [c] ON [m].[CompanyId] = [c].[Id]
+      INNER JOIN [Companies] AS [c0] ON [c].[Id] = [c0].[Id]
+      ORDER BY [m].[Name]
+      OFFSET @__p_0 ROWS FETCH NEXT @__p_1 ROWS ONLY
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__p_0='?' (DbType = Int32), @__p_1='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT [m].[Id], [m].[Name], [m].[Type], [m].[Color], [m].[status], [m].[PriceDay], [m].[PriceWeek], [m].[PriceMonth], [m].[LicensePlate], [m].[MotorbikeAvatar], [a0].[Id], [a0].[Name], [a0].[PhoneNumber], [c0].[Id], [c0].[Name]
+      FROM [Motorbikes] AS [m]
+      LEFT JOIN [AspNetUsers] AS [a] ON [m].[UserId] = [a].[Id]
+      INNER JOIN [AspNetUsers] AS [a0] ON [a].[Id] = [a0].[Id]
+      INNER JOIN [Companies] AS [c] ON [m].[CompanyId] = [c].[Id]
+      INNER JOIN [Companies] AS [c0] ON [c].[Id] = [c0].[Id]
+      ORDER BY [m].[Name]
+      OFFSET @__p_0 ROWS FETCH NEXT @__p_1 ROWS ONLY
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__normalizedEmail_0='?' (Size = 256)], CommandType='Text', CommandTimeout='30']
+      SELECT TOP(2) [a].[Id], [a].[AccessFailedCount], [a].[ConcurrencyStamp], [a].[CreatedAt], [a].[Email], [a].[EmailConfirmed], [a].[IdentityImageBack], [a].[IdentityImagePre], [a].[IdentityNumber], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[Name], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UrlAvatar], [a].[UserName]
+      FROM [AspNetUsers] AS [a]
+      WHERE [a].[NormalizedEmail] = @__normalizedEmail_0
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__userId_0='?' (Size = 450)], CommandType='Text', CommandTimeout='30']
+      SELECT [a0].[Name]
+      FROM [AspNetUserRoles] AS [a]
+      INNER JOIN [AspNetRoles] AS [a0] ON [a].[RoleId] = [a0].[Id]
+      WHERE [a].[UserId] = @__userId_0
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__p_0='?' (DbType = Int32), @__p_1='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT [m].[Id], [m].[Name], [m].[Type], [m].[Color], [m].[status], [m].[PriceDay], [m].[PriceWeek], [m].[PriceMonth], [m].[LicensePlate], [m].[MotorbikeAvatar], [a0].[Id], [a0].[Name], [a0].[PhoneNumber], [c0].[Id], [c0].[Name]
+      FROM [Motorbikes] AS [m]
+      LEFT JOIN [AspNetUsers] AS [a] ON [m].[UserId] = [a].[Id]
+      INNER JOIN [AspNetUsers] AS [a0] ON [a].[Id] = [a0].[Id]
+      INNER JOIN [Companies] AS [c] ON [m].[CompanyId] = [c].[Id]
+      INNER JOIN [Companies] AS [c0] ON [c].[Id] = [c0].[Id]
+      ORDER BY [m].[Name]
+      OFFSET @__p_0 ROWS FETCH NEXT @__p_1 ROWS ONLY
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__normalizedEmail_0='?' (Size = 256)], CommandType='Text', CommandTimeout='30']
+      SELECT TOP(2) [a].[Id], [a].[AccessFailedCount], [a].[ConcurrencyStamp], [a].[CreatedAt], [a].[Email], [a].[EmailConfirmed], [a].[IdentityImageBack], [a].[IdentityImagePre], [a].[IdentityNumber], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[Name], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UrlAvatar], [a].[UserName]
+      FROM [AspNetUsers] AS [a]
+      WHERE [a].[NormalizedEmail] = @__normalizedEmail_0
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__userId_0='?' (Size = 450)], CommandType='Text', CommandTimeout='30']
+      SELECT [a0].[Name]
+      FROM [AspNetUserRoles] AS [a]
+      INNER JOIN [AspNetRoles] AS [a0] ON [a].[RoleId] = [a0].[Id]
+      WHERE [a].[UserId] = @__userId_0
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT [c].[Id], [c].[Name]
+      FROM [Companies] AS [c]
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__p_0='?' (DbType = Int32), @__p_1='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT [m].[Id], [m].[Name], [m].[Type], [m].[Color], [m].[status], [m].[PriceDay], [m].[PriceWeek], [m].[PriceMonth], [m].[LicensePlate], [m].[MotorbikeAvatar], [a0].[Id], [a0].[Name], [a0].[PhoneNumber], [c0].[Id], [c0].[Name]
+      FROM [Motorbikes] AS [m]
+      LEFT JOIN [AspNetUsers] AS [a] ON [m].[UserId] = [a].[Id]
+      INNER JOIN [AspNetUsers] AS [a0] ON [a].[Id] = [a0].[Id]
+      INNER JOIN [Companies] AS [c] ON [m].[CompanyId] = [c].[Id]
+      INNER JOIN [Companies] AS [c0] ON [c].[Id] = [c0].[Id]
+      ORDER BY [m].[Name]
+      OFFSET @__p_0 ROWS FETCH NEXT @__p_1 ROWS ONLY
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__normalizedEmail_0='?' (Size = 256)], CommandType='Text', CommandTimeout='30']
+      SELECT TOP(2) [a].[Id], [a].[AccessFailedCount], [a].[ConcurrencyStamp], [a].[CreatedAt], [a].[Email], [a].[EmailConfirmed], [a].[IdentityImageBack], [a].[IdentityImagePre], [a].[IdentityNumber], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[Name], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UrlAvatar], [a].[UserName]
+      FROM [AspNetUsers] AS [a]
+      WHERE [a].[NormalizedEmail] = @__normalizedEmail_0
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__userId_0='?' (Size = 450)], CommandType='Text', CommandTimeout='30']
+      SELECT [a0].[Name]
+      FROM [AspNetUserRoles] AS [a]
+      INNER JOIN [AspNetRoles] AS [a0] ON [a].[RoleId] = [a0].[Id]
+      WHERE [a].[UserId] = @__userId_0
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (3ms) [Parameters=[@__userId_0='?' (Size = 450), @__p_1='?' (DbType = Int32), @__p_2='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT [m].[Id], [m].[Name], [m].[Type], [m].[Color], [m].[status], [m].[PriceDay], [m].[PriceWeek], [m].[PriceMonth], [m].[LicensePlate], [m].[MotorbikeAvatar], [a0].[Id], [a0].[Name], [a0].[PhoneNumber], [c0].[Id], [c0].[Name]
+      FROM [Motorbikes] AS [m]
+      LEFT JOIN [AspNetUsers] AS [a] ON [m].[UserId] = [a].[Id]
+      INNER JOIN [AspNetUsers] AS [a0] ON [a].[Id] = [a0].[Id]
+      INNER JOIN [Companies] AS [c] ON [m].[CompanyId] = [c].[Id]
+      INNER JOIN [Companies] AS [c0] ON [c].[Id] = [c0].[Id]
+      WHERE [a0].[Id] = @__userId_0
+      ORDER BY [m].[Name]
+      OFFSET @__p_1 ROWS FETCH NEXT @__p_2 ROWS ONLY
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (3ms) [Parameters=[@__userId_0='?' (Size = 450), @__p_1='?' (DbType = Int32), @__p_2='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT [a].[Id], [a].[CreatedAt], [a].[RentalBegin], [a].[RentalEnd], [a].[RentalReturn], [a].[LocationReceive], [a].[StatusAppointment], [a].[StatusPayment], [a].[RentalPrice], [a].[OwnerId], [a].[MotorbikeId], [a0].[Id], [a0].[Name], [a0].[PhoneNumber], [m].[Id], [m].[Name], [m].[LicensePlate]
+      FROM [Appointments] AS [a]
+      INNER JOIN [AspNetUsers] AS [a0] ON [a].[CustomerId] = [a0].[Id]
+      INNER JOIN [Motorbikes] AS [m] ON [a].[MotorbikeId] = [m].[Id]
+      WHERE [a].[OwnerId] = @__userId_0
+      ORDER BY CONVERT(date, [a].[CreatedAt]), CONVERT(time, [a].[CreatedAt])
+      OFFSET @__p_1 ROWS FETCH NEXT @__p_2 ROWS ONLY
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__p_0='?' (DbType = Int32), @__p_1='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT [m].[Id], [m].[Name], [m].[Type], [m].[Color], [m].[status], [m].[PriceDay], [m].[PriceWeek], [m].[PriceMonth], [m].[LicensePlate], [m].[MotorbikeAvatar], [a0].[Id], [a0].[Name], [a0].[PhoneNumber], [c0].[Id], [c0].[Name]
+      FROM [Motorbikes] AS [m]
+      LEFT JOIN [AspNetUsers] AS [a] ON [m].[UserId] = [a].[Id]
+      INNER JOIN [AspNetUsers] AS [a0] ON [a].[Id] = [a0].[Id]
+      INNER JOIN [Companies] AS [c] ON [m].[CompanyId] = [c].[Id]
+      INNER JOIN [Companies] AS [c0] ON [c].[Id] = [c0].[Id]
+      ORDER BY [m].[Name]
+      OFFSET @__p_0 ROWS FETCH NEXT @__p_1 ROWS ONLY
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (6ms) [Parameters=[@__p_0='?' (DbType = Int32), @__p_1='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT [m].[Id], [m].[Name], [m].[Type], [m].[Color], [m].[status], [m].[PriceDay], [m].[PriceWeek], [m].[PriceMonth], [m].[LicensePlate], [m].[MotorbikeAvatar], [a0].[Id], [a0].[Name], [a0].[PhoneNumber], [c0].[Id], [c0].[Name]
+      FROM [Motorbikes] AS [m]
+      LEFT JOIN [AspNetUsers] AS [a] ON [m].[UserId] = [a].[Id]
+      INNER JOIN [AspNetUsers] AS [a0] ON [a].[Id] = [a0].[Id]
+      INNER JOIN [Companies] AS [c] ON [m].[CompanyId] = [c].[Id]
+      INNER JOIN [Companies] AS [c0] ON [c].[Id] = [c0].[Id]
+      ORDER BY [m].[Name]
+      OFFSET @__p_0 ROWS FETCH NEXT @__p_1 ROWS ONLY
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__normalizedEmail_0='?' (Size = 256)], CommandType='Text', CommandTimeout='30']
+      SELECT TOP(2) [a].[Id], [a].[AccessFailedCount], [a].[ConcurrencyStamp], [a].[CreatedAt], [a].[Email], [a].[EmailConfirmed], [a].[IdentityImageBack], [a].[IdentityImagePre], [a].[IdentityNumber], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[Name], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UrlAvatar], [a].[UserName]
+      FROM [AspNetUsers] AS [a]
+      WHERE [a].[NormalizedEmail] = @__normalizedEmail_0
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (3ms) [Parameters=[@__userId_0='?' (Size = 450)], CommandType='Text', CommandTimeout='30']
+      SELECT [a0].[Name]
+      FROM [AspNetUserRoles] AS [a]
+      INNER JOIN [AspNetRoles] AS [a0] ON [a].[RoleId] = [a0].[Id]
+      WHERE [a].[UserId] = @__userId_0
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (3ms) [Parameters=[@__userId_0='?' (Size = 450), @__p_1='?' (DbType = Int32), @__p_2='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT [m].[Id], [m].[Name], [m].[Type], [m].[Color], [m].[status], [m].[PriceDay], [m].[PriceWeek], [m].[PriceMonth], [m].[LicensePlate], [m].[MotorbikeAvatar], [a0].[Id], [a0].[Name], [a0].[PhoneNumber], [c0].[Id], [c0].[Name]
+      FROM [Motorbikes] AS [m]
+      LEFT JOIN [AspNetUsers] AS [a] ON [m].[UserId] = [a].[Id]
+      INNER JOIN [AspNetUsers] AS [a0] ON [a].[Id] = [a0].[Id]
+      INNER JOIN [Companies] AS [c] ON [m].[CompanyId] = [c].[Id]
+      INNER JOIN [Companies] AS [c0] ON [c].[Id] = [c0].[Id]
+      WHERE [a0].[Id] = @__userId_0
+      ORDER BY [m].[Name]
+      OFFSET @__p_1 ROWS FETCH NEXT @__p_2 ROWS ONLY
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (3ms) [Parameters=[@__OwnerId_0='?' (Size = 450), @__Status_Appointment_Cancel_1='?' (DbType = Int32), @__beginDate_2='?' (DbType = DateTime2), @__endDate_3='?' (DbType = DateTime2)], CommandType='Text', CommandTimeout='30']
+      SELECT [t].[Key], COUNT(*), COALESCE(SUM([t].[RentalPrice]), 0)
+      FROM (
+          SELECT [a].[RentalPrice], CONVERT(date, [a].[RentalBegin]) AS [Key]
+          FROM [Appointments] AS [a]
+          WHERE [a].[OwnerId] = @__OwnerId_0 AND [a].[StatusAppointment] <> @__Status_Appointment_Cancel_1 AND [a].[RentalBegin] >= @__beginDate_2 AND [a].[RentalBegin] <= @__endDate_3
+      ) AS [t]
+      GROUP BY [t].[Key]
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__userId_0='?' (Size = 450), @__p_1='?' (DbType = Int32), @__p_2='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT [m].[Id], [m].[Name], [m].[Type], [m].[Color], [m].[status], [m].[PriceDay], [m].[PriceWeek], [m].[PriceMonth], [m].[LicensePlate], [m].[MotorbikeAvatar], [a0].[Id], [a0].[Name], [a0].[PhoneNumber], [c0].[Id], [c0].[Name]
+      FROM [Motorbikes] AS [m]
+      LEFT JOIN [AspNetUsers] AS [a] ON [m].[UserId] = [a].[Id]
+      INNER JOIN [AspNetUsers] AS [a0] ON [a].[Id] = [a0].[Id]
+      INNER JOIN [Companies] AS [c] ON [m].[CompanyId] = [c].[Id]
+      INNER JOIN [Companies] AS [c0] ON [c].[Id] = [c0].[Id]
+      WHERE [a0].[Id] = @__userId_0
+      ORDER BY [m].[Name]
+      OFFSET @__p_1 ROWS FETCH NEXT @__p_2 ROWS ONLY
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__p_0='?' (DbType = Int32), @__p_1='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT [m].[Id], [m].[Name], [m].[Type], [m].[Color], [m].[status], [m].[PriceDay], [m].[PriceWeek], [m].[PriceMonth], [m].[LicensePlate], [m].[MotorbikeAvatar], [a0].[Id], [a0].[Name], [a0].[PhoneNumber], [c0].[Id], [c0].[Name]
+      FROM [Motorbikes] AS [m]
+      LEFT JOIN [AspNetUsers] AS [a] ON [m].[UserId] = [a].[Id]
+      INNER JOIN [AspNetUsers] AS [a0] ON [a].[Id] = [a0].[Id]
+      INNER JOIN [Companies] AS [c] ON [m].[CompanyId] = [c].[Id]
+      INNER JOIN [Companies] AS [c0] ON [c].[Id] = [c0].[Id]
+      ORDER BY [m].[Name]
+      OFFSET @__p_0 ROWS FETCH NEXT @__p_1 ROWS ONLY
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (3ms) [Parameters=[@__normalizedEmail_0='?' (Size = 256)], CommandType='Text', CommandTimeout='30']
+      SELECT TOP(2) [a].[Id], [a].[AccessFailedCount], [a].[ConcurrencyStamp], [a].[CreatedAt], [a].[Email], [a].[EmailConfirmed], [a].[IdentityImageBack], [a].[IdentityImagePre], [a].[IdentityNumber], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[Name], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UrlAvatar], [a].[UserName]
+      FROM [AspNetUsers] AS [a]
+      WHERE [a].[NormalizedEmail] = @__normalizedEmail_0
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (2ms) [Parameters=[@__userId_0='?' (Size = 450)], CommandType='Text', CommandTimeout='30']
+      SELECT [a0].[Name]
+      FROM [AspNetUserRoles] AS [a]
+      INNER JOIN [AspNetRoles] AS [a0] ON [a].[RoleId] = [a0].[Id]
+      WHERE [a].[UserId] = @__userId_0
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (4ms) [Parameters=[@__userId_0='?' (Size = 450), @__p_1='?' (DbType = Int32), @__p_2='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT [m].[Id], [m].[Name], [m].[Type], [m].[Color], [m].[status], [m].[PriceDay], [m].[PriceWeek], [m].[PriceMonth], [m].[LicensePlate], [m].[MotorbikeAvatar], [a0].[Id], [a0].[Name], [a0].[PhoneNumber], [c0].[Id], [c0].[Name]
+      FROM [Motorbikes] AS [m]
+      LEFT JOIN [AspNetUsers] AS [a] ON [m].[UserId] = [a].[Id]
+      INNER JOIN [AspNetUsers] AS [a0] ON [a].[Id] = [a0].[Id]
+      INNER JOIN [Companies] AS [c] ON [m].[CompanyId] = [c].[Id]
+      INNER JOIN [Companies] AS [c0] ON [c].[Id] = [c0].[Id]
+      WHERE [a0].[Id] = @__userId_0
+      ORDER BY [m].[Name]
+      OFFSET @__p_1 ROWS FETCH NEXT @__p_2 ROWS ONLY
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (3ms) [Parameters=[@__userId_0='?' (Size = 450), @__p_1='?' (DbType = Int32), @__p_2='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT [a].[Id], [a].[CreatedAt], [a].[RentalBegin], [a].[RentalEnd], [a].[RentalReturn], [a].[LocationReceive], [a].[StatusAppointment], [a].[StatusPayment], [a].[RentalPrice], [a].[OwnerId], [a].[MotorbikeId], [a0].[Id], [a0].[Name], [a0].[PhoneNumber], [m].[Id], [m].[Name], [m].[LicensePlate]
+      FROM [Appointments] AS [a]
+      INNER JOIN [AspNetUsers] AS [a0] ON [a].[CustomerId] = [a0].[Id]
+      INNER JOIN [Motorbikes] AS [m] ON [a].[MotorbikeId] = [m].[Id]
+      WHERE [a].[OwnerId] = @__userId_0
+      ORDER BY CONVERT(date, [a].[CreatedAt]), CONVERT(time, [a].[CreatedAt])
+      OFFSET @__p_1 ROWS FETCH NEXT @__p_2 ROWS ONLY
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__userId_0='?' (Size = 450), @__p_1='?' (DbType = Int32), @__p_2='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT [m].[Id], [m].[Name], [m].[Type], [m].[Color], [m].[status], [m].[PriceDay], [m].[PriceWeek], [m].[PriceMonth], [m].[LicensePlate], [m].[MotorbikeAvatar], [a0].[Id], [a0].[Name], [a0].[PhoneNumber], [c0].[Id], [c0].[Name]
+      FROM [Motorbikes] AS [m]
+      LEFT JOIN [AspNetUsers] AS [a] ON [m].[UserId] = [a].[Id]
+      INNER JOIN [AspNetUsers] AS [a0] ON [a].[Id] = [a0].[Id]
+      INNER JOIN [Companies] AS [c] ON [m].[CompanyId] = [c].[Id]
+      INNER JOIN [Companies] AS [c0] ON [c].[Id] = [c0].[Id]
+      WHERE [a0].[Id] = @__userId_0
+      ORDER BY [m].[Name]
+      OFFSET @__p_1 ROWS FETCH NEXT @__p_2 ROWS ONLY
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__userId_0='?' (Size = 450), @__p_1='?' (DbType = Int32), @__p_2='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT [a].[Id], [a].[CreatedAt], [a].[RentalBegin], [a].[RentalEnd], [a].[RentalReturn], [a].[LocationReceive], [a].[StatusAppointment], [a].[StatusPayment], [a].[RentalPrice], [a].[OwnerId], [a].[MotorbikeId], [a0].[Id], [a0].[Name], [a0].[PhoneNumber], [m].[Id], [m].[Name], [m].[LicensePlate]
+      FROM [Appointments] AS [a]
+      INNER JOIN [AspNetUsers] AS [a0] ON [a].[CustomerId] = [a0].[Id]
+      INNER JOIN [Motorbikes] AS [m] ON [a].[MotorbikeId] = [m].[Id]
+      WHERE [a].[OwnerId] = @__userId_0
+      ORDER BY CONVERT(date, [a].[CreatedAt]), CONVERT(time, [a].[CreatedAt])
+      OFFSET @__p_1 ROWS FETCH NEXT @__p_2 ROWS ONLY
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__userId_0='?' (Size = 450), @__p_1='?' (DbType = Int32), @__p_2='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT [m].[Id], [m].[Name], [m].[Type], [m].[Color], [m].[status], [m].[PriceDay], [m].[PriceWeek], [m].[PriceMonth], [m].[LicensePlate], [m].[MotorbikeAvatar], [a0].[Id], [a0].[Name], [a0].[PhoneNumber], [c0].[Id], [c0].[Name]
+      FROM [Motorbikes] AS [m]
+      LEFT JOIN [AspNetUsers] AS [a] ON [m].[UserId] = [a].[Id]
+      INNER JOIN [AspNetUsers] AS [a0] ON [a].[Id] = [a0].[Id]
+      INNER JOIN [Companies] AS [c] ON [m].[CompanyId] = [c].[Id]
+      INNER JOIN [Companies] AS [c0] ON [c].[Id] = [c0].[Id]
+      WHERE [a0].[Id] = @__userId_0
+      ORDER BY [m].[Name]
+      OFFSET @__p_1 ROWS FETCH NEXT @__p_2 ROWS ONLY
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (3ms) [Parameters=[@__userId_0='?' (Size = 450), @__creterias_FilterStatus_1='?' (DbType = Int32), @__p_2='?' (DbType = Int32), @__p_3='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT [m].[Id], [m].[Name], [m].[Type], [m].[Color], [m].[status], [m].[PriceDay], [m].[PriceWeek], [m].[PriceMonth], [m].[LicensePlate], [m].[MotorbikeAvatar], [a0].[Id], [a0].[Name], [a0].[PhoneNumber], [c0].[Id], [c0].[Name]
+      FROM [Motorbikes] AS [m]
+      LEFT JOIN [AspNetUsers] AS [a] ON [m].[UserId] = [a].[Id]
+      INNER JOIN [AspNetUsers] AS [a0] ON [a].[Id] = [a0].[Id]
+      INNER JOIN [Companies] AS [c] ON [m].[CompanyId] = [c].[Id]
+      INNER JOIN [Companies] AS [c0] ON [c].[Id] = [c0].[Id]
+      WHERE [a0].[Id] = @__userId_0 AND [m].[status] = @__creterias_FilterStatus_1
+      ORDER BY [m].[Name]
+      OFFSET @__p_2 ROWS FETCH NEXT @__p_3 ROWS ONLY
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__userId_0='?' (Size = 450), @__creterias_FilterStatus_1='?' (DbType = Int32), @__p_2='?' (DbType = Int32), @__p_3='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT [m].[Id], [m].[Name], [m].[Type], [m].[Color], [m].[status], [m].[PriceDay], [m].[PriceWeek], [m].[PriceMonth], [m].[LicensePlate], [m].[MotorbikeAvatar], [a0].[Id], [a0].[Name], [a0].[PhoneNumber], [c0].[Id], [c0].[Name]
+      FROM [Motorbikes] AS [m]
+      LEFT JOIN [AspNetUsers] AS [a] ON [m].[UserId] = [a].[Id]
+      INNER JOIN [AspNetUsers] AS [a0] ON [a].[Id] = [a0].[Id]
+      INNER JOIN [Companies] AS [c] ON [m].[CompanyId] = [c].[Id]
+      INNER JOIN [Companies] AS [c0] ON [c].[Id] = [c0].[Id]
+      WHERE [a0].[Id] = @__userId_0 AND [m].[status] = @__creterias_FilterStatus_1
+      ORDER BY [m].[Name]
+      OFFSET @__p_2 ROWS FETCH NEXT @__p_3 ROWS ONLY
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__userId_0='?' (Size = 450), @__creterias_FilterStatus_1='?' (DbType = Int32), @__p_2='?' (DbType = Int32), @__p_3='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT [m].[Id], [m].[Name], [m].[Type], [m].[Color], [m].[status], [m].[PriceDay], [m].[PriceWeek], [m].[PriceMonth], [m].[LicensePlate], [m].[MotorbikeAvatar], [a0].[Id], [a0].[Name], [a0].[PhoneNumber], [c0].[Id], [c0].[Name]
+      FROM [Motorbikes] AS [m]
+      LEFT JOIN [AspNetUsers] AS [a] ON [m].[UserId] = [a].[Id]
+      INNER JOIN [AspNetUsers] AS [a0] ON [a].[Id] = [a0].[Id]
+      INNER JOIN [Companies] AS [c] ON [m].[CompanyId] = [c].[Id]
+      INNER JOIN [Companies] AS [c0] ON [c].[Id] = [c0].[Id]
+      WHERE [a0].[Id] = @__userId_0 AND [m].[status] = @__creterias_FilterStatus_1
+      ORDER BY [m].[Name]
+      OFFSET @__p_2 ROWS FETCH NEXT @__p_3 ROWS ONLY
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__userId_0='?' (Size = 450), @__p_1='?' (DbType = Int32), @__p_2='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT [m].[Id], [m].[Name], [m].[Type], [m].[Color], [m].[status], [m].[PriceDay], [m].[PriceWeek], [m].[PriceMonth], [m].[LicensePlate], [m].[MotorbikeAvatar], [a0].[Id], [a0].[Name], [a0].[PhoneNumber], [c0].[Id], [c0].[Name]
+      FROM [Motorbikes] AS [m]
+      LEFT JOIN [AspNetUsers] AS [a] ON [m].[UserId] = [a].[Id]
+      INNER JOIN [AspNetUsers] AS [a0] ON [a].[Id] = [a0].[Id]
+      INNER JOIN [Companies] AS [c] ON [m].[CompanyId] = [c].[Id]
+      INNER JOIN [Companies] AS [c0] ON [c].[Id] = [c0].[Id]
+      WHERE [a0].[Id] = @__userId_0
+      ORDER BY [m].[Name]
+      OFFSET @__p_1 ROWS FETCH NEXT @__p_2 ROWS ONLY
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (3ms) [Parameters=[@__userId_0='?' (Size = 450), @__creterias_FilterType_1='?' (DbType = Int32), @__p_2='?' (DbType = Int32), @__p_3='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT [m].[Id], [m].[Name], [m].[Type], [m].[Color], [m].[status], [m].[PriceDay], [m].[PriceWeek], [m].[PriceMonth], [m].[LicensePlate], [m].[MotorbikeAvatar], [a0].[Id], [a0].[Name], [a0].[PhoneNumber], [c0].[Id], [c0].[Name]
+      FROM [Motorbikes] AS [m]
+      LEFT JOIN [AspNetUsers] AS [a] ON [m].[UserId] = [a].[Id]
+      INNER JOIN [AspNetUsers] AS [a0] ON [a].[Id] = [a0].[Id]
+      INNER JOIN [Companies] AS [c] ON [m].[CompanyId] = [c].[Id]
+      INNER JOIN [Companies] AS [c0] ON [c].[Id] = [c0].[Id]
+      WHERE [a0].[Id] = @__userId_0 AND [m].[Type] = @__creterias_FilterType_1
+      ORDER BY [m].[Name]
+      OFFSET @__p_2 ROWS FETCH NEXT @__p_3 ROWS ONLY
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__userId_0='?' (Size = 450), @__creterias_FilterType_1='?' (DbType = Int32), @__p_2='?' (DbType = Int32), @__p_3='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT [m].[Id], [m].[Name], [m].[Type], [m].[Color], [m].[status], [m].[PriceDay], [m].[PriceWeek], [m].[PriceMonth], [m].[LicensePlate], [m].[MotorbikeAvatar], [a0].[Id], [a0].[Name], [a0].[PhoneNumber], [c0].[Id], [c0].[Name]
+      FROM [Motorbikes] AS [m]
+      LEFT JOIN [AspNetUsers] AS [a] ON [m].[UserId] = [a].[Id]
+      INNER JOIN [AspNetUsers] AS [a0] ON [a].[Id] = [a0].[Id]
+      INNER JOIN [Companies] AS [c] ON [m].[CompanyId] = [c].[Id]
+      INNER JOIN [Companies] AS [c0] ON [c].[Id] = [c0].[Id]
+      WHERE [a0].[Id] = @__userId_0 AND [m].[Type] = @__creterias_FilterType_1
+      ORDER BY [m].[Name]
+      OFFSET @__p_2 ROWS FETCH NEXT @__p_3 ROWS ONLY
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__userId_0='?' (Size = 450), @__creterias_FilterType_1='?' (DbType = Int32), @__p_2='?' (DbType = Int32), @__p_3='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT [m].[Id], [m].[Name], [m].[Type], [m].[Color], [m].[status], [m].[PriceDay], [m].[PriceWeek], [m].[PriceMonth], [m].[LicensePlate], [m].[MotorbikeAvatar], [a0].[Id], [a0].[Name], [a0].[PhoneNumber], [c0].[Id], [c0].[Name]
+      FROM [Motorbikes] AS [m]
+      LEFT JOIN [AspNetUsers] AS [a] ON [m].[UserId] = [a].[Id]
+      INNER JOIN [AspNetUsers] AS [a0] ON [a].[Id] = [a0].[Id]
+      INNER JOIN [Companies] AS [c] ON [m].[CompanyId] = [c].[Id]
+      INNER JOIN [Companies] AS [c0] ON [c].[Id] = [c0].[Id]
+      WHERE [a0].[Id] = @__userId_0 AND [m].[Type] = @__creterias_FilterType_1
+      ORDER BY [m].[Name]
+      OFFSET @__p_2 ROWS FETCH NEXT @__p_3 ROWS ONLY
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (3ms) [Parameters=[@__userId_0='?' (Size = 450), @__creterias_FilterStatus_1='?' (DbType = Int32), @__creterias_FilterType_2='?' (DbType = Int32), @__p_3='?' (DbType = Int32), @__p_4='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT [m].[Id], [m].[Name], [m].[Type], [m].[Color], [m].[status], [m].[PriceDay], [m].[PriceWeek], [m].[PriceMonth], [m].[LicensePlate], [m].[MotorbikeAvatar], [a0].[Id], [a0].[Name], [a0].[PhoneNumber], [c0].[Id], [c0].[Name]
+      FROM [Motorbikes] AS [m]
+      LEFT JOIN [AspNetUsers] AS [a] ON [m].[UserId] = [a].[Id]
+      INNER JOIN [AspNetUsers] AS [a0] ON [a].[Id] = [a0].[Id]
+      INNER JOIN [Companies] AS [c] ON [m].[CompanyId] = [c].[Id]
+      INNER JOIN [Companies] AS [c0] ON [c].[Id] = [c0].[Id]
+      WHERE [a0].[Id] = @__userId_0 AND [m].[status] = @__creterias_FilterStatus_1 AND [m].[Type] = @__creterias_FilterType_2
+      ORDER BY [m].[Name]
+      OFFSET @__p_3 ROWS FETCH NEXT @__p_4 ROWS ONLY
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT [c].[Id], [c].[Name]
+      FROM [Companies] AS [c]
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__userId_0='?' (Size = 450), @__p_1='?' (DbType = Int32), @__p_2='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT [m].[Id], [m].[Name], [m].[Type], [m].[Color], [m].[status], [m].[PriceDay], [m].[PriceWeek], [m].[PriceMonth], [m].[LicensePlate], [m].[MotorbikeAvatar], [a0].[Id], [a0].[Name], [a0].[PhoneNumber], [c0].[Id], [c0].[Name]
+      FROM [Motorbikes] AS [m]
+      LEFT JOIN [AspNetUsers] AS [a] ON [m].[UserId] = [a].[Id]
+      INNER JOIN [AspNetUsers] AS [a0] ON [a].[Id] = [a0].[Id]
+      INNER JOIN [Companies] AS [c] ON [m].[CompanyId] = [c].[Id]
+      INNER JOIN [Companies] AS [c0] ON [c].[Id] = [c0].[Id]
+      WHERE [a0].[Id] = @__userId_0
+      ORDER BY [m].[Name]
+      OFFSET @__p_1 ROWS FETCH NEXT @__p_2 ROWS ONLY
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (4ms) [Parameters=[@__p_0='?' (DbType = Int32), @__p_1='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT [m].[Id], [m].[Name], [m].[Type], [m].[Color], [m].[status], [m].[PriceDay], [m].[PriceWeek], [m].[PriceMonth], [m].[LicensePlate], [m].[MotorbikeAvatar], [a0].[Id], [a0].[Name], [a0].[PhoneNumber], [c0].[Id], [c0].[Name]
+      FROM [Motorbikes] AS [m]
+      LEFT JOIN [AspNetUsers] AS [a] ON [m].[UserId] = [a].[Id]
+      INNER JOIN [AspNetUsers] AS [a0] ON [a].[Id] = [a0].[Id]
+      INNER JOIN [Companies] AS [c] ON [m].[CompanyId] = [c].[Id]
+      INNER JOIN [Companies] AS [c0] ON [c].[Id] = [c0].[Id]
+      ORDER BY [m].[Name]
+      OFFSET @__p_0 ROWS FETCH NEXT @__p_1 ROWS ONLY
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__normalizedEmail_0='?' (Size = 256)], CommandType='Text', CommandTimeout='30']
+      SELECT TOP(2) [a].[Id], [a].[AccessFailedCount], [a].[ConcurrencyStamp], [a].[CreatedAt], [a].[Email], [a].[EmailConfirmed], [a].[IdentityImageBack], [a].[IdentityImagePre], [a].[IdentityNumber], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[Name], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UrlAvatar], [a].[UserName]
+      FROM [AspNetUsers] AS [a]
+      WHERE [a].[NormalizedEmail] = @__normalizedEmail_0
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (3ms) [Parameters=[@__userId_0='?' (Size = 450)], CommandType='Text', CommandTimeout='30']
+      SELECT [a0].[Name]
+      FROM [AspNetUserRoles] AS [a]
+      INNER JOIN [AspNetRoles] AS [a0] ON [a].[RoleId] = [a0].[Id]
+      WHERE [a].[UserId] = @__userId_0
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (3ms) [Parameters=[@__userId_0='?' (Size = 450), @__p_1='?' (DbType = Int32), @__p_2='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT [m].[Id], [m].[Name], [m].[Type], [m].[Color], [m].[status], [m].[PriceDay], [m].[PriceWeek], [m].[PriceMonth], [m].[LicensePlate], [m].[MotorbikeAvatar], [a0].[Id], [a0].[Name], [a0].[PhoneNumber], [c0].[Id], [c0].[Name]
+      FROM [Motorbikes] AS [m]
+      LEFT JOIN [AspNetUsers] AS [a] ON [m].[UserId] = [a].[Id]
+      INNER JOIN [AspNetUsers] AS [a0] ON [a].[Id] = [a0].[Id]
+      INNER JOIN [Companies] AS [c] ON [m].[CompanyId] = [c].[Id]
+      INNER JOIN [Companies] AS [c0] ON [c].[Id] = [c0].[Id]
+      WHERE [a0].[Id] = @__userId_0
+      ORDER BY [m].[Name]
+      OFFSET @__p_1 ROWS FETCH NEXT @__p_2 ROWS ONLY
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (3ms) [Parameters=[@__userId_0='?' (Size = 450), @__p_1='?' (DbType = Int32), @__p_2='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT [a].[Id], [a].[CreatedAt], [a].[RentalBegin], [a].[RentalEnd], [a].[RentalReturn], [a].[LocationReceive], [a].[StatusAppointment], [a].[StatusPayment], [a].[RentalPrice], [a].[OwnerId], [a].[MotorbikeId], [a0].[Id], [a0].[Name], [a0].[PhoneNumber], [m].[Id], [m].[Name], [m].[LicensePlate]
+      FROM [Appointments] AS [a]
+      INNER JOIN [AspNetUsers] AS [a0] ON [a].[CustomerId] = [a0].[Id]
+      INNER JOIN [Motorbikes] AS [m] ON [a].[MotorbikeId] = [m].[Id]
+      WHERE [a].[OwnerId] = @__userId_0
+      ORDER BY CONVERT(date, [a].[CreatedAt]), CONVERT(time, [a].[CreatedAt])
+      OFFSET @__p_1 ROWS FETCH NEXT @__p_2 ROWS ONLY
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (2ms) [Parameters=[@__OwnerId_0='?' (Size = 450), @__Status_Appointment_Cancel_1='?' (DbType = Int32), @__beginDate_2='?' (DbType = DateTime2), @__endDate_3='?' (DbType = DateTime2)], CommandType='Text', CommandTimeout='30']
+      SELECT [t].[Key], COUNT(*), COALESCE(SUM([t].[RentalPrice]), 0)
+      FROM (
+          SELECT [a].[RentalPrice], CONVERT(date, [a].[RentalBegin]) AS [Key]
+          FROM [Appointments] AS [a]
+          WHERE [a].[OwnerId] = @__OwnerId_0 AND [a].[StatusAppointment] <> @__Status_Appointment_Cancel_1 AND [a].[RentalBegin] >= @__beginDate_2 AND [a].[RentalBegin] <= @__endDate_3
+      ) AS [t]
+      GROUP BY [t].[Key]
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__OwnerId_0='?' (Size = 450), @__Status_Appointment_Cancel_1='?' (DbType = Int32), @__beginDate_2='?' (DbType = DateTime2), @__endDate_3='?' (DbType = DateTime2)], CommandType='Text', CommandTimeout='30']
+      SELECT [t].[Key], COUNT(*), COALESCE(SUM([t].[RentalPrice]), 0)
+      FROM (
+          SELECT [a].[RentalPrice], CONVERT(date, [a].[RentalBegin]) AS [Key]
+          FROM [Appointments] AS [a]
+          WHERE [a].[OwnerId] = @__OwnerId_0 AND [a].[StatusAppointment] <> @__Status_Appointment_Cancel_1 AND [a].[RentalBegin] >= @__beginDate_2 AND [a].[RentalBegin] <= @__endDate_3
+      ) AS [t]
+      GROUP BY [t].[Key]
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__userId_0='?' (Size = 450), @__p_1='?' (DbType = Int32), @__p_2='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT [m].[Id], [m].[Name], [m].[Type], [m].[Color], [m].[status], [m].[PriceDay], [m].[PriceWeek], [m].[PriceMonth], [m].[LicensePlate], [m].[MotorbikeAvatar], [a0].[Id], [a0].[Name], [a0].[PhoneNumber], [c0].[Id], [c0].[Name]
+      FROM [Motorbikes] AS [m]
+      LEFT JOIN [AspNetUsers] AS [a] ON [m].[UserId] = [a].[Id]
+      INNER JOIN [AspNetUsers] AS [a0] ON [a].[Id] = [a0].[Id]
+      INNER JOIN [Companies] AS [c] ON [m].[CompanyId] = [c].[Id]
+      INNER JOIN [Companies] AS [c0] ON [c].[Id] = [c0].[Id]
+      WHERE [a0].[Id] = @__userId_0
+      ORDER BY [m].[Name]
+      OFFSET @__p_1 ROWS FETCH NEXT @__p_2 ROWS ONLY
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__userId_0='?' (Size = 450), @__p_1='?' (DbType = Int32), @__p_2='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT [a].[Id], [a].[CreatedAt], [a].[RentalBegin], [a].[RentalEnd], [a].[RentalReturn], [a].[LocationReceive], [a].[StatusAppointment], [a].[StatusPayment], [a].[RentalPrice], [a].[OwnerId], [a].[MotorbikeId], [a0].[Id], [a0].[Name], [a0].[PhoneNumber], [m].[Id], [m].[Name], [m].[LicensePlate]
+      FROM [Appointments] AS [a]
+      INNER JOIN [AspNetUsers] AS [a0] ON [a].[CustomerId] = [a0].[Id]
+      INNER JOIN [Motorbikes] AS [m] ON [a].[MotorbikeId] = [m].[Id]
+      WHERE [a].[OwnerId] = @__userId_0
+      ORDER BY CONVERT(date, [a].[CreatedAt]), CONVERT(time, [a].[CreatedAt])
+      OFFSET @__p_1 ROWS FETCH NEXT @__p_2 ROWS ONLY
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__p_0='?' (DbType = Int32), @__p_1='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT [m].[Id], [m].[Name], [m].[Type], [m].[Color], [m].[status], [m].[PriceDay], [m].[PriceWeek], [m].[PriceMonth], [m].[LicensePlate], [m].[MotorbikeAvatar], [a0].[Id], [a0].[Name], [a0].[PhoneNumber], [c0].[Id], [c0].[Name]
+      FROM [Motorbikes] AS [m]
+      LEFT JOIN [AspNetUsers] AS [a] ON [m].[UserId] = [a].[Id]
+      INNER JOIN [AspNetUsers] AS [a0] ON [a].[Id] = [a0].[Id]
+      INNER JOIN [Companies] AS [c] ON [m].[CompanyId] = [c].[Id]
+      INNER JOIN [Companies] AS [c0] ON [c].[Id] = [c0].[Id]
+      ORDER BY [m].[Name]
+      OFFSET @__p_0 ROWS FETCH NEXT @__p_1 ROWS ONLY
+fail: Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddleware[1]
+      An unhandled exception has occurred while executing the request.
+      Microsoft.Data.SqlClient.SqlException (0x80131904): Cannot open database "MotorRental" requested by the login. The login failed.
+      Login failed for user 'DESKTOP-ONFAP50\tuananh'.
+         at Microsoft.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+         at Microsoft.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+         at Microsoft.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+         at Microsoft.Data.SqlClient.TdsParser.Run(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj)
+         at Microsoft.Data.SqlClient.SqlInternalConnectionTds.CompleteLogin(Boolean enlistOK)
+         at Microsoft.Data.SqlClient.SqlInternalConnectionTds.AttemptOneLogin(ServerInfo serverInfo, String newPassword, SecureString newSecurePassword, Boolean ignoreSniOpenTimeout, TimeoutTimer timeout, Boolean withFailover)
+         at Microsoft.Data.SqlClient.SqlInternalConnectionTds.LoginNoFailover(ServerInfo serverInfo, String newPassword, SecureString newSecurePassword, Boolean redirectedUserInstance, SqlConnectionString connectionOptions, SqlCredential credential, TimeoutTimer timeout)
+         at Microsoft.Data.SqlClient.SqlInternalConnectionTds.OpenLoginEnlist(TimeoutTimer timeout, SqlConnectionString connectionOptions, SqlCredential credential, String newPassword, SecureString newSecurePassword, Boolean redirectedUserInstance)
+         at Microsoft.Data.SqlClient.SqlInternalConnectionTds..ctor(DbConnectionPoolIdentity identity, SqlConnectionString connectionOptions, SqlCredential credential, Object providerInfo, String newPassword, SecureString newSecurePassword, Boolean redirectedUserInstance, SqlConnectionString userConnectionOptions, SessionData reconnectSessionData, Boolean applyTransientFaultHandling, String accessToken, DbConnectionPool pool)
+         at Microsoft.Data.SqlClient.SqlConnectionFactory.CreateConnection(DbConnectionOptions options, DbConnectionPoolKey poolKey, Object poolGroupProviderInfo, DbConnectionPool pool, DbConnection owningConnection, DbConnectionOptions userOptions)
+         at Microsoft.Data.ProviderBase.DbConnectionFactory.CreatePooledConnection(DbConnectionPool pool, DbConnection owningObject, DbConnectionOptions options, DbConnectionPoolKey poolKey, DbConnectionOptions userOptions)
+         at Microsoft.Data.ProviderBase.DbConnectionPool.CreateObject(DbConnection owningObject, DbConnectionOptions userOptions, DbConnectionInternal oldConnection)
+         at Microsoft.Data.ProviderBase.DbConnectionPool.UserCreateRequest(DbConnection owningObject, DbConnectionOptions userOptions, DbConnectionInternal oldConnection)
+         at Microsoft.Data.ProviderBase.DbConnectionPool.TryGetConnection(DbConnection owningObject, UInt32 waitForMultipleObjectsTimeout, Boolean allowCreate, Boolean onlyOneCheckConnection, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+         at Microsoft.Data.ProviderBase.DbConnectionFactory.TryGetConnection(DbConnection owningConnection, TaskCompletionSource`1 retry, DbConnectionOptions userOptions, DbConnectionInternal oldConnection, DbConnectionInternal& connection)
+         at Microsoft.Data.ProviderBase.DbConnectionInternal.TryOpenConnectionInternal(DbConnection outerConnection, DbConnectionFactory connectionFactory, TaskCompletionSource`1 retry, DbConnectionOptions userOptions)
+         at Microsoft.Data.SqlClient.SqlConnection.TryOpen(TaskCompletionSource`1 retry, SqlConnectionOverrides overrides)
+         at Microsoft.Data.SqlClient.SqlConnection.Open(SqlConnectionOverrides overrides)
+         at Microsoft.Data.SqlClient.SqlConnection.Open()
+         at MotorRental.Infrastructure.SqlServer.Repository.StatisticRepository.CalculateRentalsAndTotalAmount(String OwnerId, DateTime beginDate, DateTime endDate) in D:\angular\MotorRental.API-master\MotorRental.Infrastructure.Data\Repository\StatisticRepository.cs:line 27
+         at MotorRental.UseCase.Statistical.OrderStatistics.CalculateRentalsAndTotalAmount(String OwnerId, DateTime beginDate, DateTime endDate) in D:\angular\MotorRental.API-master\MotorRental.Application\Statistical\OrderStatistics.cs:line 21
+         at MotorRental.Infrastructure.Presentation.Controllers.StatisticalController.StatisticCalculateRentalsAndTotalAmount(DateTime begin, DateTime end) in D:\angular\MotorRental.API-master\MotorRental.Infrastructure.Presentation\Controllers\StatisticalController.cs:line 56
+         at lambda_method311(Closure, Object)
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.AwaitableObjectResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+      --- End of stack trace from previous location ---
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+         at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+         at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+         at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+         at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+         at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+      ClientConnectionId:0d6000bb-52ca-4d18-9a55-36732039faf0
+      Error Number:4060,State:1,Class:11
+fail: Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddleware[1]
+      An unhandled exception has occurred while executing the request.
+      Microsoft.Data.SqlClient.SqlException (0x80131904): Cannot open database "MotorRental" requested by the login. The login failed.
+      Login failed for user 'DESKTOP-ONFAP50\tuananh'.
+         at Microsoft.Data.ProviderBase.DbConnectionPool.TryGetConnection(DbConnection owningObject, UInt32 waitForMultipleObjectsTimeout, Boolean allowCreate, Boolean onlyOneCheckConnection, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+         at Microsoft.Data.ProviderBase.DbConnectionFactory.TryGetConnection(DbConnection owningConnection, TaskCompletionSource`1 retry, DbConnectionOptions userOptions, DbConnectionInternal oldConnection, DbConnectionInternal& connection)
+         at Microsoft.Data.ProviderBase.DbConnectionInternal.TryOpenConnectionInternal(DbConnection outerConnection, DbConnectionFactory connectionFactory, TaskCompletionSource`1 retry, DbConnectionOptions userOptions)
+         at Microsoft.Data.SqlClient.SqlConnection.TryOpen(TaskCompletionSource`1 retry, SqlConnectionOverrides overrides)
+         at Microsoft.Data.SqlClient.SqlConnection.Open(SqlConnectionOverrides overrides)
+         at Microsoft.Data.SqlClient.SqlConnection.Open()
+         at MotorRental.Infrastructure.SqlServer.Repository.StatisticRepository.CalculateRentalsAndTotalAmount(String OwnerId, DateTime beginDate, DateTime endDate) in D:\angular\MotorRental.API-master\MotorRental.Infrastructure.Data\Repository\StatisticRepository.cs:line 27
+         at MotorRental.UseCase.Statistical.OrderStatistics.CalculateRentalsAndTotalAmount(String OwnerId, DateTime beginDate, DateTime endDate) in D:\angular\MotorRental.API-master\MotorRental.Application\Statistical\OrderStatistics.cs:line 21
+         at MotorRental.Infrastructure.Presentation.Controllers.StatisticalController.StatisticCalculateRentalsAndTotalAmount(DateTime begin, DateTime end) in D:\angular\MotorRental.API-master\MotorRental.Infrastructure.Presentation\Controllers\StatisticalController.cs:line 56
+         at lambda_method311(Closure, Object)
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.AwaitableObjectResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+      --- End of stack trace from previous location ---
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+         at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+         at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+         at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+         at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+         at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+      ClientConnectionId:0d6000bb-52ca-4d18-9a55-36732039faf0
+      Error Number:4060,State:1,Class:11
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__p_0='?' (DbType = Int32), @__p_1='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT [m].[Id], [m].[Name], [m].[Type], [m].[Color], [m].[status], [m].[PriceDay], [m].[PriceWeek], [m].[PriceMonth], [m].[LicensePlate], [m].[MotorbikeAvatar], [a0].[Id], [a0].[Name], [a0].[PhoneNumber], [c0].[Id], [c0].[Name]
+      FROM [Motorbikes] AS [m]
+      LEFT JOIN [AspNetUsers] AS [a] ON [m].[UserId] = [a].[Id]
+      INNER JOIN [AspNetUsers] AS [a0] ON [a].[Id] = [a0].[Id]
+      INNER JOIN [Companies] AS [c] ON [m].[CompanyId] = [c].[Id]
+      INNER JOIN [Companies] AS [c0] ON [c].[Id] = [c0].[Id]
+      ORDER BY [m].[Name]
+      OFFSET @__p_0 ROWS FETCH NEXT @__p_1 ROWS ONLY
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__normalizedEmail_0='?' (Size = 256)], CommandType='Text', CommandTimeout='30']
+      SELECT TOP(2) [a].[Id], [a].[AccessFailedCount], [a].[ConcurrencyStamp], [a].[CreatedAt], [a].[Email], [a].[EmailConfirmed], [a].[IdentityImageBack], [a].[IdentityImagePre], [a].[IdentityNumber], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[Name], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UrlAvatar], [a].[UserName]
+      FROM [AspNetUsers] AS [a]
+      WHERE [a].[NormalizedEmail] = @__normalizedEmail_0
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__userId_0='?' (Size = 450)], CommandType='Text', CommandTimeout='30']
+      SELECT [a0].[Name]
+      FROM [AspNetUserRoles] AS [a]
+      INNER JOIN [AspNetRoles] AS [a0] ON [a].[RoleId] = [a0].[Id]
+      WHERE [a].[UserId] = @__userId_0
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__p_0='?' (DbType = Int32), @__p_1='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT [m].[Id], [m].[Name], [m].[Type], [m].[Color], [m].[status], [m].[PriceDay], [m].[PriceWeek], [m].[PriceMonth], [m].[LicensePlate], [m].[MotorbikeAvatar], [a0].[Id], [a0].[Name], [a0].[PhoneNumber], [c0].[Id], [c0].[Name]
+      FROM [Motorbikes] AS [m]
+      LEFT JOIN [AspNetUsers] AS [a] ON [m].[UserId] = [a].[Id]
+      INNER JOIN [AspNetUsers] AS [a0] ON [a].[Id] = [a0].[Id]
+      INNER JOIN [Companies] AS [c] ON [m].[CompanyId] = [c].[Id]
+      INNER JOIN [Companies] AS [c0] ON [c].[Id] = [c0].[Id]
+      ORDER BY [m].[Name]
+      OFFSET @__p_0 ROWS FETCH NEXT @__p_1 ROWS ONLY
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__normalizedEmail_0='?' (Size = 256)], CommandType='Text', CommandTimeout='30']
+      SELECT TOP(2) [a].[Id], [a].[AccessFailedCount], [a].[ConcurrencyStamp], [a].[CreatedAt], [a].[Email], [a].[EmailConfirmed], [a].[IdentityImageBack], [a].[IdentityImagePre], [a].[IdentityNumber], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[Name], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UrlAvatar], [a].[UserName]
+      FROM [AspNetUsers] AS [a]
+      WHERE [a].[NormalizedEmail] = @__normalizedEmail_0
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__userId_0='?' (Size = 450)], CommandType='Text', CommandTimeout='30']
+      SELECT [a0].[Name]
+      FROM [AspNetUserRoles] AS [a]
+      INNER JOIN [AspNetRoles] AS [a0] ON [a].[RoleId] = [a0].[Id]
+      WHERE [a].[UserId] = @__userId_0
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (6ms) [Parameters=[@__p_0='?' (DbType = Int32), @__p_1='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT [m].[Id], [m].[Name], [m].[Type], [m].[Color], [m].[status], [m].[PriceDay], [m].[PriceWeek], [m].[PriceMonth], [m].[LicensePlate], [m].[MotorbikeAvatar], [a0].[Id], [a0].[Name], [a0].[PhoneNumber], [c0].[Id], [c0].[Name]
+      FROM [Motorbikes] AS [m]
+      LEFT JOIN [AspNetUsers] AS [a] ON [m].[UserId] = [a].[Id]
+      INNER JOIN [AspNetUsers] AS [a0] ON [a].[Id] = [a0].[Id]
+      INNER JOIN [Companies] AS [c] ON [m].[CompanyId] = [c].[Id]
+      INNER JOIN [Companies] AS [c0] ON [c].[Id] = [c0].[Id]
+      ORDER BY [m].[Name]
+      OFFSET @__p_0 ROWS FETCH NEXT @__p_1 ROWS ONLY
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__p_0='?' (DbType = Int32), @__p_1='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT [m].[Id], [m].[Name], [m].[Type], [m].[Color], [m].[status], [m].[PriceDay], [m].[PriceWeek], [m].[PriceMonth], [m].[LicensePlate], [m].[MotorbikeAvatar], [a0].[Id], [a0].[Name], [a0].[PhoneNumber], [c0].[Id], [c0].[Name]
+      FROM [Motorbikes] AS [m]
+      LEFT JOIN [AspNetUsers] AS [a] ON [m].[UserId] = [a].[Id]
+      INNER JOIN [AspNetUsers] AS [a0] ON [a].[Id] = [a0].[Id]
+      INNER JOIN [Companies] AS [c] ON [m].[CompanyId] = [c].[Id]
+      INNER JOIN [Companies] AS [c0] ON [c].[Id] = [c0].[Id]
+      ORDER BY [m].[Name]
+      OFFSET @__p_0 ROWS FETCH NEXT @__p_1 ROWS ONLY
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__normalizedEmail_0='?' (Size = 256)], CommandType='Text', CommandTimeout='30']
+      SELECT TOP(2) [a].[Id], [a].[AccessFailedCount], [a].[ConcurrencyStamp], [a].[CreatedAt], [a].[Email], [a].[EmailConfirmed], [a].[IdentityImageBack], [a].[IdentityImagePre], [a].[IdentityNumber], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[Name], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UrlAvatar], [a].[UserName]
+      FROM [AspNetUsers] AS [a]
+      WHERE [a].[NormalizedEmail] = @__normalizedEmail_0
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (2ms) [Parameters=[@__userId_0='?' (Size = 450)], CommandType='Text', CommandTimeout='30']
+      SELECT [a0].[Name]
+      FROM [AspNetUserRoles] AS [a]
+      INNER JOIN [AspNetRoles] AS [a0] ON [a].[RoleId] = [a0].[Id]
+      WHERE [a].[UserId] = @__userId_0
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (3ms) [Parameters=[@__userId_0='?' (Size = 450), @__p_1='?' (DbType = Int32), @__p_2='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT [m].[Id], [m].[Name], [m].[Type], [m].[Color], [m].[status], [m].[PriceDay], [m].[PriceWeek], [m].[PriceMonth], [m].[LicensePlate], [m].[MotorbikeAvatar], [a0].[Id], [a0].[Name], [a0].[PhoneNumber], [c0].[Id], [c0].[Name]
+      FROM [Motorbikes] AS [m]
+      LEFT JOIN [AspNetUsers] AS [a] ON [m].[UserId] = [a].[Id]
+      INNER JOIN [AspNetUsers] AS [a0] ON [a].[Id] = [a0].[Id]
+      INNER JOIN [Companies] AS [c] ON [m].[CompanyId] = [c].[Id]
+      INNER JOIN [Companies] AS [c0] ON [c].[Id] = [c0].[Id]
+      WHERE [a0].[Id] = @__userId_0
+      ORDER BY [m].[Name]
+      OFFSET @__p_1 ROWS FETCH NEXT @__p_2 ROWS ONLY
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (3ms) [Parameters=[@__userId_0='?' (Size = 450), @__p_1='?' (DbType = Int32), @__p_2='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT [a].[Id], [a].[CreatedAt], [a].[RentalBegin], [a].[RentalEnd], [a].[RentalReturn], [a].[LocationReceive], [a].[StatusAppointment], [a].[StatusPayment], [a].[RentalPrice], [a].[OwnerId], [a].[MotorbikeId], [a0].[Id], [a0].[Name], [a0].[PhoneNumber], [m].[Id], [m].[Name], [m].[LicensePlate]
+      FROM [Appointments] AS [a]
+      INNER JOIN [AspNetUsers] AS [a0] ON [a].[CustomerId] = [a0].[Id]
+      INNER JOIN [Motorbikes] AS [m] ON [a].[MotorbikeId] = [m].[Id]
+      WHERE [a].[OwnerId] = @__userId_0
+      ORDER BY CONVERT(date, [a].[CreatedAt]), CONVERT(time, [a].[CreatedAt])
+      OFFSET @__p_1 ROWS FETCH NEXT @__p_2 ROWS ONLY
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (2ms) [Parameters=[@__OwnerId_0='?' (Size = 450), @__Status_Appointment_Cancel_1='?' (DbType = Int32), @__beginDate_2='?' (DbType = DateTime2), @__endDate_3='?' (DbType = DateTime2)], CommandType='Text', CommandTimeout='30']
+      SELECT [t].[Key], COUNT(*), COALESCE(SUM([t].[RentalPrice]), 0)
+      FROM (
+          SELECT [a].[RentalPrice], CONVERT(date, [a].[RentalBegin]) AS [Key]
+          FROM [Appointments] AS [a]
+          WHERE [a].[OwnerId] = @__OwnerId_0 AND [a].[StatusAppointment] <> @__Status_Appointment_Cancel_1 AND [a].[RentalBegin] >= @__beginDate_2 AND [a].[RentalBegin] <= @__endDate_3
+      ) AS [t]
+      GROUP BY [t].[Key]
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__userId_0='?' (Size = 450), @__p_1='?' (DbType = Int32), @__p_2='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT [m].[Id], [m].[Name], [m].[Type], [m].[Color], [m].[status], [m].[PriceDay], [m].[PriceWeek], [m].[PriceMonth], [m].[LicensePlate], [m].[MotorbikeAvatar], [a0].[Id], [a0].[Name], [a0].[PhoneNumber], [c0].[Id], [c0].[Name]
+      FROM [Motorbikes] AS [m]
+      LEFT JOIN [AspNetUsers] AS [a] ON [m].[UserId] = [a].[Id]
+      INNER JOIN [AspNetUsers] AS [a0] ON [a].[Id] = [a0].[Id]
+      INNER JOIN [Companies] AS [c] ON [m].[CompanyId] = [c].[Id]
+      INNER JOIN [Companies] AS [c0] ON [c].[Id] = [c0].[Id]
+      WHERE [a0].[Id] = @__userId_0
+      ORDER BY [m].[Name]
+      OFFSET @__p_1 ROWS FETCH NEXT @__p_2 ROWS ONLY
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__userId_0='?' (Size = 450), @__p_1='?' (DbType = Int32), @__p_2='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT [a].[Id], [a].[CreatedAt], [a].[RentalBegin], [a].[RentalEnd], [a].[RentalReturn], [a].[LocationReceive], [a].[StatusAppointment], [a].[StatusPayment], [a].[RentalPrice], [a].[OwnerId], [a].[MotorbikeId], [a0].[Id], [a0].[Name], [a0].[PhoneNumber], [m].[Id], [m].[Name], [m].[LicensePlate]
+      FROM [Appointments] AS [a]
+      INNER JOIN [AspNetUsers] AS [a0] ON [a].[CustomerId] = [a0].[Id]
+      INNER JOIN [Motorbikes] AS [m] ON [a].[MotorbikeId] = [m].[Id]
+      WHERE [a].[OwnerId] = @__userId_0
+      ORDER BY CONVERT(date, [a].[CreatedAt]), CONVERT(time, [a].[CreatedAt])
+      OFFSET @__p_1 ROWS FETCH NEXT @__p_2 ROWS ONLY
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__userId_0='?' (Size = 450), @__p_1='?' (DbType = Int32), @__p_2='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT [m].[Id], [m].[Name], [m].[Type], [m].[Color], [m].[status], [m].[PriceDay], [m].[PriceWeek], [m].[PriceMonth], [m].[LicensePlate], [m].[MotorbikeAvatar], [a0].[Id], [a0].[Name], [a0].[PhoneNumber], [c0].[Id], [c0].[Name]
+      FROM [Motorbikes] AS [m]
+      LEFT JOIN [AspNetUsers] AS [a] ON [m].[UserId] = [a].[Id]
+      INNER JOIN [AspNetUsers] AS [a0] ON [a].[Id] = [a0].[Id]
+      INNER JOIN [Companies] AS [c] ON [m].[CompanyId] = [c].[Id]
+      INNER JOIN [Companies] AS [c0] ON [c].[Id] = [c0].[Id]
+      WHERE [a0].[Id] = @__userId_0
+      ORDER BY [m].[Name]
+      OFFSET @__p_1 ROWS FETCH NEXT @__p_2 ROWS ONLY
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__userId_0='?' (Size = 450), @__p_1='?' (DbType = Int32), @__p_2='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT [a].[Id], [a].[CreatedAt], [a].[RentalBegin], [a].[RentalEnd], [a].[RentalReturn], [a].[LocationReceive], [a].[StatusAppointment], [a].[StatusPayment], [a].[RentalPrice], [a].[OwnerId], [a].[MotorbikeId], [a0].[Id], [a0].[Name], [a0].[PhoneNumber], [m].[Id], [m].[Name], [m].[LicensePlate]
+      FROM [Appointments] AS [a]
+      INNER JOIN [AspNetUsers] AS [a0] ON [a].[CustomerId] = [a0].[Id]
+      INNER JOIN [Motorbikes] AS [m] ON [a].[MotorbikeId] = [m].[Id]
+      WHERE [a].[OwnerId] = @__userId_0
+      ORDER BY CONVERT(date, [a].[CreatedAt]), CONVERT(time, [a].[CreatedAt])
+      OFFSET @__p_1 ROWS FETCH NEXT @__p_2 ROWS ONLY
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__userId_0='?' (Size = 450), @__p_1='?' (DbType = Int32), @__p_2='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT [m].[Id], [m].[Name], [m].[Type], [m].[Color], [m].[status], [m].[PriceDay], [m].[PriceWeek], [m].[PriceMonth], [m].[LicensePlate], [m].[MotorbikeAvatar], [a0].[Id], [a0].[Name], [a0].[PhoneNumber], [c0].[Id], [c0].[Name]
+      FROM [Motorbikes] AS [m]
+      LEFT JOIN [AspNetUsers] AS [a] ON [m].[UserId] = [a].[Id]
+      INNER JOIN [AspNetUsers] AS [a0] ON [a].[Id] = [a0].[Id]
+      INNER JOIN [Companies] AS [c] ON [m].[CompanyId] = [c].[Id]
+      INNER JOIN [Companies] AS [c0] ON [c].[Id] = [c0].[Id]
+      WHERE [a0].[Id] = @__userId_0
+      ORDER BY [m].[Name]
+      OFFSET @__p_1 ROWS FETCH NEXT @__p_2 ROWS ONLY
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__userId_0='?' (Size = 450), @__p_1='?' (DbType = Int32), @__p_2='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT [a].[Id], [a].[CreatedAt], [a].[RentalBegin], [a].[RentalEnd], [a].[RentalReturn], [a].[LocationReceive], [a].[StatusAppointment], [a].[StatusPayment], [a].[RentalPrice], [a].[OwnerId], [a].[MotorbikeId], [a0].[Id], [a0].[Name], [a0].[PhoneNumber], [m].[Id], [m].[Name], [m].[LicensePlate]
+      FROM [Appointments] AS [a]
+      INNER JOIN [AspNetUsers] AS [a0] ON [a].[CustomerId] = [a0].[Id]
+      INNER JOIN [Motorbikes] AS [m] ON [a].[MotorbikeId] = [m].[Id]
+      WHERE [a].[OwnerId] = @__userId_0
+      ORDER BY CONVERT(date, [a].[CreatedAt]), CONVERT(time, [a].[CreatedAt])
+      OFFSET @__p_1 ROWS FETCH NEXT @__p_2 ROWS ONLY
